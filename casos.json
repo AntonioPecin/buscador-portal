@@ -1,0 +1,38 @@
+{
+  "fonte": "Matomo, site 298 (portal antigo www.ms.gov.br), URLs /buscar/q=..., de 01/06/2026 a 29/11/2026. 'visitas' = visitas na busca no período. 'esperado' = trecho do título do serviço que resolve a busca; vale qualquer um da lista. Lista vazia = a busca não deveria trazer serviço.",
+  "casos": [
+    {"termo": "inscrição estadual", "grupo": "frequente", "visitas": 10025, "esperado": ["(ccis) - inscrição de empresas", "(cap) - inscrição de produtor rural"]},
+    {"termo": "ipva", "grupo": "frequente", "visitas": 9841, "esperado": ["ipva - consulta de débito", "ipva ou licenciamento - emitir boleto", "emitir boleto para pagar ipva ou licenciamento"]},
+    {"termo": "procon", "grupo": "frequente", "visitas": 3102, "esperado": ["procon/ms"]},
+    {"termo": "substituição tributária", "grupo": "frequente", "visitas": 2517, "esperado": ["substituição tributária", "substituto tributário"]},
+    {"termo": "itcd", "grupo": "frequente", "visitas": 1141, "esperado": ["itcd"]},
+    {"termo": "autoparcelamento", "grupo": "frequente", "visitas": 901, "esperado": ["autoparcelamento"]},
+    {"termo": "licenciamento", "grupo": "frequente", "visitas": 352, "esperado": ["emitir guia de licenciamento anual", "ipva ou licenciamento - emitir boleto", "emitir boleto para pagar ipva ou licenciamento"]},
+    {"termo": "nota fiscal", "grupo": "frequente", "visitas": 194, "esperado": ["nota fiscal"]},
+    {"termo": "rg", "grupo": "frequente", "visitas": 165, "esperado": ["solicitar carteira de identidade"]},
+    {"termo": "cnh", "grupo": "frequente", "visitas": 109, "esperado": ["carteira nacional de habilitação", "cnh"]},
+    {"termo": "boletim de ocorrência", "grupo": "frequente", "visitas": 24, "esperado": ["boletim de ocorrência", "boletins de ocorrência"]},
+    {"termo": "histórico escolar", "grupo": "frequente", "visitas": 17, "esperado": ["histórico escolar"]},
+
+    {"termo": "pagar licenciamento", "grupo": "frase do cidadão", "visitas": 19, "esperado": ["emitir guia de licenciamento anual", "ipva ou licenciamento - emitir boleto", "emitir boleto para pagar ipva ou licenciamento"]},
+    {"termo": "2 via do rg", "grupo": "frase do cidadão", "visitas": 3, "esperado": ["solicitar carteira de identidade"]},
+    {"termo": "carteirinha de visitante", "grupo": "frase do cidadão", "visitas": 9, "esperado": ["carteira de visitante do sistema prisional"]},
+    {"termo": "antecedentes criminais", "grupo": "frase do cidadão", "visitas": 4, "esperado": ["certidão de antecedentes criminais"]},
+    {"termo": "matrícula escolar", "grupo": "frase do cidadão", "visitas": 4, "esperado": ["solicitar matrícula", "confirmar continuidade em escola"]},
+    {"termo": "comunicação de venda", "grupo": "frase do cidadão", "visitas": 1, "esperado": ["comunicar venda de veículo", "comunicação de venda de veículo"]},
+    {"termo": "consultar débitos", "grupo": "frase do cidadão", "visitas": 5, "esperado": ["ipva - consulta de débito", "consultar débitos"]},
+    {"termo": "certidão negativa", "grupo": "frase do cidadão", "visitas": 3, "esperado": ["certidão negativa de débitos"]},
+
+    {"termo": "indetidade", "grupo": "erro de digitação", "visitas": 2, "esperado": ["solicitar carteira de identidade"]},
+    {"termo": "carteira de indentidade", "grupo": "erro de digitação", "visitas": 2, "esperado": ["solicitar carteira de identidade"]},
+    {"termo": "licenciamnto de veiculo", "grupo": "erro de digitação", "visitas": 2, "esperado": ["emitir guia de licenciamento anual", "ipva ou licenciamento - emitir boleto", "emitir boleto para pagar ipva ou licenciamento", "documento anual do veículo"]},
+    {"termo": "bolitim de ocorrencia", "grupo": "erro de digitação", "visitas": 1, "esperado": ["boletim de ocorrência", "boletins de ocorrência"]},
+    {"termo": "consultar debitos", "grupo": "erro de digitação", "visitas": 5, "esperado": ["ipva - consulta de débito", "consultar débitos"]},
+    {"termo": "infracao", "grupo": "erro de digitação", "visitas": 2, "esperado": ["contestar multa", "auto de infração"]},
+
+    {"termo": "carnaval", "grupo": "não deveria trazer", "visitas": 0, "esperado": []},
+    {"termo": "de", "grupo": "não deveria trazer", "visitas": 0, "esperado": []},
+    {"termo": "sao paulo", "grupo": "não deveria trazer", "visitas": 5, "esperado": []},
+    {"termo": "aline", "grupo": "não deveria trazer", "visitas": 2, "esperado": []}
+  ]
+}

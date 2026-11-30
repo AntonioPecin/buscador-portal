@@ -1,0 +1,1178 @@
+{
+ "data": "30/11/2026",
+ "cartas_planilha": 1220,
+ "casos": [
+  {
+   "termo": "inscrição estadual",
+   "grupo": "frequente",
+   "visitas": 10025,
+   "esperado": [
+    "(ccis) - inscrição de empresas",
+    "(cap) - inscrição de produtor rural"
+   ],
+   "novo": {
+    "nomes": [
+     "Cancelamento ou suspensão de inscrição estadual de terceiro no cadastro",
+     "Cadastro da agropecuária (CAP) - inscrição estadual provisória para produtor rural em processo de regularização fundiária, assentamento, posse ou propriedade litigiosa",
+     "Cadastro do comércio, indústria e serviços (CCIS) - inscrição de empresas",
+     "Cadastro da agropecuária (CAP) - inscrição de apicultor e de meliponicultor",
+     "Cadastro da agropecuária (CAP) - inscrição de produtor rural",
+     "Cadastro da agropecuária (CAP) - inscrição de produtor rural em terras indígenas",
+     "Cadastro do comércio, indústria e serviços (CCIS) - baixa da inscrição estadual",
+     "Cadastro do comércio, indústria e serviços (CCIS) - inscrição estadual temporária para empresas do ramo de construção civil",
+     "Providência cadastral para apreciação da Superintendência",
+     "Cadastro do comércio, indústria e serviços (CCIS) - inscrição de frigoríficos"
+    ],
+    "total": 357,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/01-inscricao-estadual-novo.webm",
+    "resultado": "top 3"
+   },
+   "antigo": {
+    "nomes": [
+     "Cadastro da agropecuária (CAP) - baixa da inscrição estadual",
+     "Cadastro da agropecuária (CAP) - inscrição de apicultor e de meliponicultor",
+     "Cadastro da agropecuária (CAP) - inscrição de pescador profissional",
+     "Cadastro da agropecuária (CAP) - inscrição de produtor rural",
+     "Cadastro da agropecuária (CAP) - inscrição de produtor rural em terras indígenas",
+     "Cadastro da agropecuária (CAP) - inscrição estadual provisória para produtor rural em processo de regularização fundiária, assentamento, posse ou propriedade litigiosa",
+     "Cadastro da agropecuária (CAP) - reativação da inscrição estadual",
+     "Cadastro da agropecuária (CAP) - reativação de inscrição estadual suspensa por vencimento de contrato",
+     "Cadastro da agropecuária (CAP) - suspensão temporária da inscrição estadual a pedido do contribuinte e sua prorrogação",
+     "Cadastro do comércio, indústria e serviços (CCIS) - baixa da inscrição estadual"
+    ],
+    "total": 10,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/01-inscricao-estadual-antigo.webm",
+    "resultado": "até o 10º"
+   }
+  },
+  {
+   "termo": "ipva",
+   "grupo": "frequente",
+   "visitas": 9841,
+   "esperado": [
+    "ipva - consulta de débito",
+    "ipva ou licenciamento - emitir boleto",
+    "emitir boleto para pagar ipva ou licenciamento"
+   ],
+   "novo": {
+    "nomes": [
+     "IPVA - redução da base de cálculo do IPVA para veículos de frotista",
+     "IPVA - redução para pessoa com deficiência (PcD)",
+     "IPVA - troca de veículo - redução para pessoa com deficiência (PcD)",
+     "IPVA - compensação de pagamento indevido",
+     "IPVA - impugnação do lançamento",
+     "IPVA - imunidade",
+     "IPVA - leilão - desvinculação de débitos anteriores - Administração Pública e leiloeiros oficiais",
+     "IPVA - leilão - desvinculação de débitos anteriores - particulares",
+     "Pedido de parcelamento de débito (PPD) de IPVA - exercícios anteriores (autoparcelamento)",
+     "IPVA - alegação/comunicação de venda de veículo"
+    ],
+    "total": 27,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/02-ipva-novo.webm",
+    "resultado": "não achou"
+   },
+   "antigo": {
+    "nomes": [
+     "Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa",
+     "IPVA - alegação/comunicação de venda de veículo",
+     "IPVA - cancelamento de débito - apreensão",
+     "IPVA - cancelamento de débito - inutilização, perecimento ou perda total",
+     "IPVA - cancelamento de débito - roubo, furto ou apropriação indébita",
+     "IPVA - compensação de pagamento indevido",
+     "IPVA - consulta de débito",
+     "IPVA - credenciamento de concessionária",
+     "IPVA - impugnação do lançamento",
+     "IPVA - imunidade"
+    ],
+    "total": 10,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/02-ipva-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "procon",
+   "grupo": "frequente",
+   "visitas": 3102,
+   "esperado": [
+    "procon/ms"
+   ],
+   "novo": {
+    "nomes": [
+     "Solicitar fiscalização Procon/MS",
+     "Solicitar atendimento no Procon/MS",
+     "Analisar processos de segurança contra incêndio e pânico PSCIP",
+     "Apresentar defesa e/ou recurso em processo administrativo sanitário PAS",
+     "Auto de lançamento e de imposição de multa (ALIM) - impugnação",
+     "Auto de lançamento e de imposição de multa (ALIM), mod. 2 - solicitação de lavratura referente a TVF e/ou TA - contraditório e ampla defesa",
+     "Auto de lançamento e de imposição de multa (ALIM), mod. 2 - solicitação de lavratura referente a TVF e/ou TA - parcelamento de débito fiscal",
+     "Cadastro da agropecuária (CAP) - inscrição estadual provisória para produtor rural em processo de regularização fundiária, assentamento, posse ou propriedade litigiosa",
+     "Consultar editais de concursos e processos seletivos da PGE/MS",
+     "Consultar solicitações - processo, livro ou serviço"
+    ],
+    "total": 280,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/03-procon-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Bloquear ligações de telemarketing",
+     "Solicitar atendimento no Procon/MS",
+     "Solicitar fiscalização Procon/MS",
+     "Solicitar orientação do Procon/MS"
+    ],
+    "total": 4,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/03-procon-antigo.webm",
+    "resultado": "top 3"
+   }
+  },
+  {
+   "termo": "substituição tributária",
+   "grupo": "frequente",
+   "visitas": 2517,
+   "esperado": [
+    "substituição tributária",
+    "substituto tributário"
+   ],
+   "novo": {
+    "nomes": [
+     "Regime especial - substituto tributário do ICMS devido sobre autopeças adquiridas em outra Unidade da Federação - apenas para atacadistas/distribuidoras de autopeças (art. 4º, I, c, 4 do Anexo V ao RICMS e art. 5º do Decreto nº 14.383/2016)",
+     "Solicitar opção de pagamento da apuração do ICMS - Substituição Tributária - Resolução SEFAZ nº 3.157/2021",
+     "Regime especial - dilatação de prazo para pagamento, por período quinzenal, do ICMS substituição tributária devido na entrada de mercadorias no estado de MS (art. 4º, I, b do Anexo V ao RICMS)",
+     "Declaração de Substituição Tributária, Diferencial de Alíquotas e Antecipação (DeSTDA) - entrega e retificação",
+     "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+     "ICMS ST - pedido de ressarcimento - Subanexo II ao Anexo III do RICMS",
+     "Regime especial - dilatação de prazo para pagamento, por período quinzenal, do ICMS ST devido na entrada de mercadorias no estado - concessionárias de veículos ou máquinas agrícolas (art. 4º, I, b do Anexo V ao RICMS e art. 5º do Decreto nº 14.383/2016)",
+     "ICMS ST-SN - 2ª revisão da cobrança - sistema e-SAP",
+     "ICMS ST-SN - revisão na hipótese de o contribuinte não ser o destinatário da mercadoria",
+     "Consulta tributária"
+    ],
+    "total": 76,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/04-substituicao-tributaria-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Declaração de Substituição Tributária, Diferencial de Alíquotas e Antecipação (DeSTDA) - entrega e retificação",
+     "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+     "ICMS ST - pedido de ressarcimento - Subanexo II ao Anexo III do RICMS",
+     "ICMS ST-SN - 2ª revisão da cobrança - sistema e-SAP",
+     "ICMS ST-SN - revisão na hipótese de o contribuinte não ser o destinatário da mercadoria",
+     "Regime especial - dilatação de prazo para pagamento, por período quinzenal, do ICMS ST devido na entrada de mercadorias no estado - concessionárias de veículos ou máquinas agrícolas (art. 4º, I, b do Anexo V ao RICMS e art. 5º do Decreto nº 14.383/2016)",
+     "Regime especial - dilatação de prazo para pagamento, por período quinzenal, do ICMS substituição tributária devido na entrada de mercadorias no estado de MS (art. 4º, I, b do Anexo V ao RICMS)",
+     "Regime especial - substituto tributário do ICMS devido sobre autopeças adquiridas em outra Unidade da Federação - apenas para atacadistas/distribuidoras de autopeças (art. 4º, I, c, 4 do Anexo V ao RICMS e art. 5º do Decreto nº 14.383/2016)",
+     "Solicitar opção de pagamento da apuração do ICMS - Substituição Tributária - Resolução SEFAZ nº 3.157/2021"
+    ],
+    "total": 9,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/04-substituicao-tributaria-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "itcd",
+   "grupo": "frequente",
+   "visitas": 1141,
+   "esperado": [
+    "itcd"
+   ],
+   "novo": {
+    "nomes": [
+     "ITCD - concessão de desconto de 30% no pagamento do ITCD incidente sobre doações de bens e direitos",
+     "ITCD - solicitação de alteração de e-mail vinculado à declaração de ITCD",
+     "ITCD - solicitação de atualização de DAEMS referente à Declaração de ITCD",
+     "ITCD - solicitação de cancelamento de declaração de ITCD",
+     "ITCD - solicitação de retificação de declaração de ITCD",
+     "ITCD - solicitação de restituição/compensação de ITCD indevido",
+     "ITCD - pedido de parcelamento de débito (PPD)",
+     "ITCD - solicitação de remissão",
+     "ITCD - solicitação de isenção para imóvel rural",
+     "ITCD - solicitação de isenção para imóvel urbano"
+    ],
+    "total": 25,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/05-itcd-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Demonstrativos de PPD de ICMS e ITCD",
+     "ITCD - concessão de desconto de 30% no pagamento do ITCD incidente sobre doações de bens e direitos",
+     "ITCD - pedido de parcelamento de débito (PPD)",
+     "ITCD - reclamação administrativa",
+     "ITCD - recurso administrativo",
+     "ITCD - solicitação de alteração de e-mail vinculado à declaração de ITCD",
+     "ITCD - solicitação de atualização de DAEMS referente à Declaração de ITCD",
+     "ITCD - solicitação de cálculo do imposto nas doações de quaisquer bens e direitos",
+     "ITCD - solicitação de cálculo do imposto sobre inventário (judicial e extrajudicial) e arrolamento",
+     "ITCD - solicitação de cancelamento de declaração de ITCD"
+    ],
+    "total": 10,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/05-itcd-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "autoparcelamento",
+   "grupo": "frequente",
+   "visitas": 901,
+   "esperado": [
+    "autoparcelamento"
+   ],
+   "novo": {
+    "nomes": [
+     "Pedido de parcelamento de débito (PPD) de IPVA - exercícios anteriores (autoparcelamento)",
+     "Pedido de parcelamento de débito (PPD) relativo ao ICMS - autoparcelamento",
+     "Auto de lançamento e de imposição de multa (ALIM), mod. 2 - solicitação de lavratura referente a TVF e/ou TA - parcelamento de débito fiscal",
+     "Contribuições previstas na Lei Complementar nº 93/2001 (FADEFE e PRÓ-DESENVOLVE) - pedido de parcelamento de débito (PPD)",
+     "ITCD - pedido de parcelamento de débito (PPD)",
+     "Solicitar parcelamento de contas de água e/ou esgoto",
+     "Demonstrativos de PPD de ICMS e ITCD",
+     "Requerer regularização de débitos / parcelamentos",
+     "Parcelar débitos de taxa de fiscalização e de multas da AGEMS",
+     "Solicitar credenciamento e autorização de instituições públicas e privadas para oferta de Cursos de ensino médio, educa profissional técnica de nível médio e educ. de Jovens e adultos, nas etapas do ensino fundamental e do ensino médio, na modalidade EaD"
+    ],
+    "total": 58,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/06-autoparcelamento-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Pedido de parcelamento de débito (PPD) de IPVA - exercícios anteriores (autoparcelamento)",
+     "Pedido de parcelamento de débito (PPD) relativo ao ICMS - autoparcelamento"
+    ],
+    "total": 2,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/06-autoparcelamento-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "licenciamento",
+   "grupo": "frequente",
+   "visitas": 352,
+   "esperado": [
+    "emitir guia de licenciamento anual",
+    "ipva ou licenciamento - emitir boleto",
+    "emitir boleto para pagar ipva ou licenciamento"
+   ],
+   "novo": {
+    "nomes": [
+     "Emitir guia de licenciamento anual",
+     "Descentralizar o licenciamento ambiental",
+     "Emitir documento anual do veículo (CRLV-e)",
+     "Solicitar licença sanitária ou sua renovação (alvará).",
+     "Emitir licença de viagem eventual ou turística intermunicipal",
+     "Emitir licença de fretamento contínuo de transporte intermunicipal de passageiros",
+     "Emitir licença de fretamento para transporte estudantil",
+     "Pagar contribuição previdenciária – servidor em licença para trato de interesse particular (TIP)",
+     "Solicitar a avaliação pericial para concessão de licença para tratamento de saúde",
+     "Pagar contribuição previdenciária – servidor em licença para acompanhamento de cônjuge (L.A.C.)"
+    ],
+    "total": 215,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/07-licenciamento-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Descentralizar o licenciamento ambiental",
+     "Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa",
+     "Emitir documento anual do veículo (CRLV-e)",
+     "Emitir guia de licenciamento anual",
+     "Licenciamento Ambiental",
+     "Licenciamento ambiental - consulta de andamentos de processos"
+    ],
+    "total": 6,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/07-licenciamento-antigo.webm",
+    "resultado": "top 3"
+   }
+  },
+  {
+   "termo": "nota fiscal",
+   "grupo": "frequente",
+   "visitas": 194,
+   "esperado": [
+    "nota fiscal"
+   ],
+   "novo": {
+    "nomes": [
+     "Nota fiscal de energia elétrica eletrônica (NF3-e), modelo 66 - credenciamento",
+     "Nota fiscal de produtor, série especial (NFP/SE) - desbloqueio para impressão de formulário",
+     "Nota fiscal eletrônica (NF-e), modelo 55 - credenciamento",
+     "Nota fiscal de produtor, série especial (NFP/SE) - prestação de contas de notas emitidas e não baixadas automaticamente ou canceladas",
+     "Nota fiscal fatura de serviços de comunicação eletrônica (NFCom) - credenciamento voluntário",
+     "Nota fiscal de produtor eletrônica (NFP-e) - emissão",
+     "Nota fiscal de produtor eletrônica (NFP-e) / Nota fiscal avulsa eletrônica (NFA-e) - emissão de carta de correção eletrônica (CC-e)",
+     "Nota fiscal avulsa eletrônica (NFA-e) - emissão",
+     "Nota fiscal de consumidor eletrônica (NFC-e), modelo 65 - credenciamento e CSC",
+     "Nota fiscal de produtor eletrônica (NFP-e) - desbloqueio para emissão"
+    ],
+    "total": 169,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/08-nota-fiscal-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Nota fiscal avulsa eletrônica (NFA-e) - cancelamento dentro do prazo de 144h",
+     "Nota fiscal avulsa eletrônica (NFA-e) - cancelamento extemporâneo",
+     "Nota fiscal avulsa eletrônica (NFA-e) - emissão",
+     "Nota fiscal de consumidor eletrônica (NFC-e), modelo 65 - credenciamento e CSC",
+     "Nota fiscal de empresas - cancelamento por motivo de extravio",
+     "Nota fiscal de energia elétrica eletrônica (NF3-e), modelo 66 - credenciamento",
+     "Nota fiscal de produtor eletrônica (NFP-e) - baixa de pendência de NFP-e de remessa com suspensão/não-incidência do ICMS, se comprovado o retorno da mercadoria",
+     "Nota fiscal de produtor eletrônica (NFP-e) - cancelamento dentro do prazo de 144h",
+     "Nota fiscal de produtor eletrônica (NFP-e) - cancelamento extemporâneo",
+     "Nota fiscal de produtor eletrônica (NFP-e) - cancelamento extemporâneo (não autorizado on-line)"
+    ],
+    "total": 10,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/08-nota-fiscal-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "rg",
+   "grupo": "frequente",
+   "visitas": 165,
+   "esperado": [
+    "solicitar carteira de identidade"
+   ],
+   "novo": {
+    "nomes": [
+     "Pedido de Declaração de Tempo de Contribuição ao RGPS (DTC)",
+     "Realização de cursos, palestras e formações em Direitos Humanos",
+     "Acessar notícias em tempo real gratuitamente (Portal da Educativa)",
+     "Declaração de compras para aquisições interestaduais de materiais de construção por consumidor final não contribuinte do ICMS ou por empresas do ramo da construção civil",
+     "Denúncia Espontânea - solicitação",
+     "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - retificação ou apostilamento",
+     "Guia para liberação de mercadoria estrangeira sem comprovação do recolhimento do ICMS (GLME) - análise e concessão de visto",
+     "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+     "ICMS - liberação da entrada de mercadorias procedentes de outras unidades da federação e destinadas à demonstração em feiras e eventos realizados no estado, com suspensão da cobrança do ICMS",
+     "ICMS - prorrogação de prazo para retorno de mercadorias ou bens remetidos ou recebidos com suspensão ou não incidência do imposto"
+    ],
+    "total": 626,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/09-rg-novo.webm",
+    "resultado": "não achou"
+   },
+   "antigo": {
+    "nomes": [
+     "Acessar agência virtual",
+     "Acessar o aplicativo MSGÁS (acompanhamento do consumo, emissão de 2ª via de fatura)",
+     "Aderir à fatura de consumo online",
+     "Aderir ao débito automático da fatura de consumo",
+     "Apresentar monitoramento de outorga de recursos hídricos",
+     "Assinar Acordo de Cooperação Técnica sobre arborização urbana e rede de energia",
+     "Atualizar cadastro",
+     "Autorização específica - crédito outorgado e redução do percentual de MVA nas operações internas realizadas por estabelecimentos comerciais atacadistas (Decreto nº 15.368/2020) - apenas para atacadistas",
+     "Autorização específica - crédito outorgado nas operações internas e interestaduais com açúcar pelos fabricantes de açúcar",
+     "Autorização específica - crédito presumido incidente nas operações com energia elétrica e serviços de comunicação"
+    ],
+    "total": 10,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/09-rg-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "cnh",
+   "grupo": "frequente",
+   "visitas": 109,
+   "esperado": [
+    "carteira nacional de habilitação",
+    "cnh"
+   ],
+   "novo": {
+    "nomes": [
+     "Participar do Programa CNH MS Social",
+     "Pedir Renovação da Carteira Nacional de Habilitação - CNH",
+     "Solicitar adição de categoria na Carteira Nacional de Habilitação - CNH",
+     "Solicitar Mudança de Categoria na Carteira Nacional de Habilitação - CNH",
+     "Solicitar Renovação de CNH com Exercício de Atividade Remunerada - EAR",
+     "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH ou Permissão para Dirigir-PpD",
+     "Falar com a Glória no WhatsApp",
+     "Emitir certidão de prontuário da carteira nacional de habilitação",
+     "Protocolar defesa e recurso a processo administrativo de suspensão/cassação de CNH",
+     "Solicitar Agendamento de Exame/Reexame Teórico Técnico"
+    ],
+    "total": 657,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/10-cnh-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Atualizar endereço de condutor (CNH/PPD)",
+     "Curso Teórico de Primeira Habilitação",
+     "Emitir certidão de prontuário da carteira nacional de habilitação",
+     "Falar com a Glória no WhatsApp",
+     "Participar do Programa CNH MS Social",
+     "Pedir Renovação da Carteira Nacional de Habilitação - CNH",
+     "Protocolar defesa e recurso a processo administrativo de suspensão/cassação de CNH",
+     "Solicitar adição de categoria na Carteira Nacional de Habilitação - CNH",
+     "Solicitar Agendamento de Exame/Reexame Teórico Técnico",
+     "Solicitar Agendamento de Exame/Reexame Teórico Técnico Condutor Infrator"
+    ],
+    "total": 10,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/10-cnh-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "boletim de ocorrência",
+   "grupo": "frequente",
+   "visitas": 24,
+   "esperado": [
+    "boletim de ocorrência",
+    "boletins de ocorrência"
+   ],
+   "novo": {
+    "nomes": [
+     "Registrar boletim de ocorrências on-line",
+     "Registrar boletins de ocorrência - B.O.",
+     "Obter certidão de ocorrência",
+     "Solicitar apoio técnico/operacional em ocorrência de desastres",
+     "Consultar ocorrências de ferrugem asiática da soja",
+     "Solicitar verificação para ocorrências com água",
+     "Consultar notas e frequência de estudantes",
+     "Emissão de boletos via site oficial",
+     "Consultar delegacias e endereços",
+     "ICMS - autorização para transferência de saldo credor acumulado para estabelecimento"
+    ],
+    "total": 15,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/11-boletim-de-ocorrencia-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Registrar boletim de ocorrências on-line"
+    ],
+    "total": 1,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/11-boletim-de-ocorrencia-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "histórico escolar",
+   "grupo": "frequente",
+   "visitas": 17,
+   "esperado": [
+    "histórico escolar"
+   ],
+   "novo": {
+    "nomes": [
+     "Solicitar 2ª via – Certificados, Diplomas, Histórico Escolar",
+     "Solicitar 2ª via – Certificados, Diplomas, Histórico Escolar e Declarações",
+     "Processo seletivo permanente – histórico escolar",
+     "Concorrer ao Prêmio Sul-Mato-Grossense de Inovação na Gestão Pública",
+     "Oferecer parceria de descontos para servidores estaduais",
+     "Solicitar a verificação de vida escolar e autenticidade de documentos escolares de estudantes do Sistema de Ensino de Mato Grosso do Sul",
+     "Acessar cursos da Escola do SUAS/MS",
+     "Obter descontos em instituições de ensino parceiras",
+     "Confirmar a autenticidade de certificações",
+     "Realizar programa ou cursos de capacitação continuada"
+    ],
+    "total": 50,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/12-historico-escolar-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Processo seletivo permanente – histórico escolar",
+     "Solicitar 2ª via – Certificados, Diplomas, Histórico Escolar",
+     "Solicitar 2ª via – Certificados, Diplomas, Histórico Escolar e Declarações"
+    ],
+    "total": 3,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/12-historico-escolar-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "pagar licenciamento",
+   "grupo": "frase do cidadão",
+   "visitas": 19,
+   "esperado": [
+    "emitir guia de licenciamento anual",
+    "ipva ou licenciamento - emitir boleto",
+    "emitir boleto para pagar ipva ou licenciamento"
+   ],
+   "novo": {
+    "nomes": [
+     "Pagar contribuição previdenciária – servidor em licença para trato de interesse particular (TIP)",
+     "Pagar contribuição previdenciária – servidor em licença para acompanhamento de cônjuge (L.A.C.)",
+     "Emitir guia de licenciamento anual",
+     "Descentralizar o licenciamento ambiental",
+     "IPVA - compensação de pagamento indevido",
+     "IPVA - restituição de pagamento indevido",
+     "Emitir documento anual do veículo (CRLV-e)",
+     "Pagar ou parcelar débito inscrito em Dívida Ativa",
+     "Autorização específica - credenciamento para remessa de alumínio a estabelecimentos de outra UF, assumindo a responsabilidade pelo pagamento do ICMS (art. 47-A, § 5º, II do Anexo III ao RICMS)",
+     "Solicitar licença sanitária ou sua renovação (alvará)."
+    ],
+    "total": 129,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/13-pagar-licenciamento-novo.webm",
+    "resultado": "top 3"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/13-pagar-licenciamento-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "2 via do rg",
+   "grupo": "frase do cidadão",
+   "visitas": 3,
+   "esperado": [
+    "solicitar carteira de identidade"
+   ],
+   "novo": {
+    "nomes": [
+     "2ª via do diploma",
+     "Solicitar 2ª via de conta",
+     "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH ou Permissão para Dirigir-PpD",
+     "2ª via de certificado de conclusão de curso",
+     "Emitir licença de viagem eventual ou turística intermunicipal",
+     "Acessar o aplicativo MSGÁS (acompanhamento do consumo, emissão de 2ª via de fatura)",
+     "Emitir 2ª via da fatura",
+     "Requerimento de 2ª via de diploma/certificado",
+     "Emitir licença de fretamento contínuo de transporte intermunicipal de passageiros",
+     "Pesquisar viabilidade"
+    ],
+    "total": 258,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/14-2-via-do-rg-novo.webm",
+    "resultado": "não achou"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/14-2-via-do-rg-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "carteirinha de visitante",
+   "grupo": "frase do cidadão",
+   "visitas": 9,
+   "esperado": [
+    "carteira de visitante do sistema prisional"
+   ],
+   "novo": {
+    "nomes": [
+     "Solicitar Carteira de Visitante do Sistema Prisional",
+     "Visitar Bioparque Pantanal",
+     "Solicitar credenciamento de visitante ao socioeducando",
+     "Pedido de confecção de carteirinha da biblioteca",
+     "Solicitar visitação e consulta de fotografias, filmes, vídeos, cartazes, discos de vinil e registros sonoros do acervo do MIS- Museu da Imagem e do Som",
+     "Visitar e contemplar obras plásticas de arte contemporânea do acervo do MARCO - Museu de Arte Contemporânea",
+     "Solicitar credenciamento de agentes religiosos",
+     "Criar senha de carteira de Pesca",
+     "Solicitar emissão de Carteira de Identidade Funcional",
+     "Solicitar carteira de identidade"
+    ],
+    "total": 25,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/15-carteirinha-de-visitante-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Solicitar Carteira de Visitante do Sistema Prisional"
+    ],
+    "total": 1,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/15-carteirinha-de-visitante-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "antecedentes criminais",
+   "grupo": "frase do cidadão",
+   "visitas": 4,
+   "esperado": [
+    "certidão de antecedentes criminais"
+   ],
+   "novo": {
+    "nomes": [
+     "Emitir certidão de antecedentes criminais",
+     "Solicitar cópia de laudos periciais",
+     "Registrar boletins de ocorrência - B.O.",
+     "Realizar denúncia ou Disque Denúncia 181",
+     "Solicitar autorização para prestação de assistência religiosa",
+     "Solicitar ronda escolar – escola segura e família forte"
+    ],
+    "total": 6,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/16-antecedentes-criminais-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Emitir certidão de antecedentes criminais"
+    ],
+    "total": 1,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/16-antecedentes-criminais-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "matrícula escolar",
+   "grupo": "frase do cidadão",
+   "visitas": 4,
+   "esperado": [
+    "solicitar matrícula",
+    "confirmar continuidade em escola"
+   ],
+   "novo": {
+    "nomes": [
+     "Concorrer ao Prêmio Sul-Mato-Grossense de Inovação na Gestão Pública",
+     "Acessar cursos da Escola do SUAS/MS",
+     "Oferecer parceria de descontos para servidores estaduais",
+     "Solicitar a verificação de vida escolar e autenticidade de documentos escolares de estudantes do Sistema de Ensino de Mato Grosso do Sul",
+     "Obter descontos em instituições de ensino parceiras",
+     "Participar do projeto bom de bola e bom na escola",
+     "Confirmar a autenticidade de certificações",
+     "Realizar programa ou cursos de capacitação continuada",
+     "Solicitar matrícula de estudantes da educação especial na Rede Estadual de Ensino",
+     "Participar dos projetos do programa MS desporto escolar PRODESC – treinamento desportivo"
+    ],
+    "total": 76,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/17-matricula-escolar-novo.webm",
+    "resultado": "até o 10º"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/17-matricula-escolar-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "comunicação de venda",
+   "grupo": "frase do cidadão",
+   "visitas": 1,
+   "esperado": [
+    "comunicar venda de veículo",
+    "comunicação de venda de veículo"
+   ],
+   "novo": {
+    "nomes": [
+     "IPVA - alegação/comunicação de venda de veículo",
+     "Comunicar venda de veículo",
+     "Autorização específica - crédito presumido incidente nas operações com energia elétrica e serviços de comunicação",
+     "Nota fiscal fatura de serviços de comunicação eletrônica (NFCom) - credenciamento voluntário",
+     "ICMS - comunicação da apropriação de crédito nos termos do art. 17, § 3º, II, “a”, da Resolução/SEFAZ nº 3.426/2025 (limite de 300 Uferms)",
+     "Solicitar a avaliação pericial para comunicação de acidente de trabalho - CAT",
+     "Atendimento da equipe de comunicação",
+     "ICMS Importação - dispensa da cobrança de ICMS sobre a importação de bens de uso exclusivo em processo de geração e de transmissão de sons e imagens ou de composição e impressão jornalística",
+     "ICMS - comunicação de registro extemporâneo de crédito fiscal",
+     "Procuração - comunicação de cancelamento"
+    ],
+    "total": 74,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/18-comunicacao-de-venda-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "IPVA - alegação/comunicação de venda de veículo"
+    ],
+    "total": 1,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/18-comunicacao-de-venda-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "consultar débitos",
+   "grupo": "frase do cidadão",
+   "visitas": 5,
+   "esperado": [
+    "ipva - consulta de débito",
+    "consultar débitos"
+   ],
+   "novo": {
+    "nomes": [
+     "Consultar débitos",
+     "IPVA - consulta de débito",
+     "Solicitar Consulta",
+     "Consultar delegacias e endereços",
+     "Consultar exames ambulatorial",
+     "Consultar Fila ambulatorial",
+     "Consultar on line o trâmite das análises de solos e calcários",
+     "Consultar os estoques dos medicamentos do Componente Especializado da Assistência Farmacêutica – CEAF",
+     "Consultar tabela de prazos",
+     "Consultar tabela de preços"
+    ],
+    "total": 105,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/19-consultar-debitos-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Consultar débitos",
+     "IPVA - consulta de débito"
+    ],
+    "total": 2,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/19-consultar-debitos-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "certidão negativa",
+   "grupo": "frase do cidadão",
+   "visitas": 3,
+   "esperado": [
+    "certidão negativa de débitos"
+   ],
+   "novo": {
+    "nomes": [
+     "Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)",
+     "Solicitar emissão de certidão negativa de débitos",
+     "Orientações para solicitação de certidão negativa de tombamento",
+     "Solicitar emissão de declaração anual de quitação de débitos",
+     "Solicitar declaração negativa relativo a multa ambiental",
+     "Certidão tributária estadual - emissão (certidão circunstanciada de débitos estaduais)",
+     "Solicitar Certidão de Regularidade Fiscal",
+     "Certidão tributária estadual - emissão (certidão positiva de débitos estaduais)",
+     "Requerer a certidão de tempo de contribuição e/ou declaração de tempo de contribuição",
+     "Solicitar Certidão de Regularidade Dominial de Imóvel Rural em Faixa de Fronteira"
+    ],
+    "total": 27,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/20-certidao-negativa-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)",
+     "Orientações para solicitação de certidão negativa de tombamento",
+     "Solicitar declaração negativa relativo a multa ambiental",
+     "Solicitar emissão de certidão negativa de débitos"
+    ],
+    "total": 4,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/20-certidao-negativa-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "indetidade",
+   "grupo": "erro de digitação",
+   "visitas": 2,
+   "esperado": [
+    "solicitar carteira de identidade"
+   ],
+   "novo": {
+    "nomes": [
+     "Programa de mobilidade internacional",
+     "Pesquisar viabilidade",
+     "Solicitar reconhecimento de identidade de gênero nos documentos acadêmicos",
+     "IPVA - compensação de pagamento indevido",
+     "IPVA - restituição de pagamento indevido",
+     "FUNDERSUL - autorização para depósito da contribuição à entidade que tenha por objetivo atividades tendentes à defesa animal ou vegetal",
+     "Pedido de reconsideração de despacho de indeferimento de atestado de inexistência para fins de diferimento do ICMS diferencial de alíquotas e de importação na aquisição de máquinas e equipamentos industriais - Termo de Acordo",
+     "Simples Nacional - impugnação do ato de indeferimento do pedido de reconsideração da opção pelo regime tributário diferenciado, simplificado e favorecido",
+     "Simples Nacional - reconsideração do ato de indeferimento da opção pelo regime tributário diferenciado, simplificado e favorecido",
+     "Solicitar carteira de identidade"
+    ],
+    "total": 85,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/21-indetidade-novo.webm",
+    "resultado": "até o 10º"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/21-indetidade-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "carteira de indentidade",
+   "grupo": "erro de digitação",
+   "visitas": 2,
+   "esperado": [
+    "solicitar carteira de identidade"
+   ],
+   "novo": {
+    "nomes": [
+     "Solicitar carteira de identidade",
+     "Solicitar emissão de Carteira de Identidade Funcional",
+     "Emitir, no formato digital, a Carteira de Identificação da Pessoa com Transtorno do Espectro Autista",
+     "Solicitar carteira de identificação por nome social - CNS",
+     "Emitir certidão de prontuário da carteira nacional de habilitação",
+     "Solicitar orientação como baixar a carteira de trabalho digital",
+     "Criar senha de carteira de Pesca",
+     "Solicitar a confecção de carteira nacional do artesão",
+     "Participar do Programa CNH MS Social",
+     "Solicitar Carteira de Visitante do Sistema Prisional"
+    ],
+    "total": 28,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/22-carteira-de-indentidade-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/22-carteira-de-indentidade-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "licenciamnto de veiculo",
+   "grupo": "erro de digitação",
+   "visitas": 2,
+   "esperado": [
+    "emitir guia de licenciamento anual",
+    "ipva ou licenciamento - emitir boleto",
+    "emitir boleto para pagar ipva ou licenciamento",
+    "documento anual do veículo"
+   ],
+   "novo": {
+    "nomes": [
+     "Emitir documento anual do veículo (CRLV-e)",
+     "Liberação de gravame em CRLV em razão de aquisição de veículo adquirido com benefício fiscal",
+     "Fazer transferência digital de veículo",
+     "Solicitar verificação de veículo tanque",
+     "Solicitar primeiro emplacamento de veículo",
+     "Transferir propriedade do veículo",
+     "IPVA - isenção geral - exceto táxi e mototáxi",
+     "IPVA - troca de veículo - redução para pessoa com deficiência (PcD)",
+     "Comunicar venda de veículo",
+     "Alterar espécie do veículo para coleção - Mesmo proprietário"
+    ],
+    "total": 35,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/23-licenciamnto-de-veiculo-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/23-licenciamnto-de-veiculo-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "bolitim de ocorrencia",
+   "grupo": "erro de digitação",
+   "visitas": 1,
+   "esperado": [
+    "boletim de ocorrência",
+    "boletins de ocorrência"
+   ],
+   "novo": {
+    "nomes": [
+     "Registrar boletim de ocorrências on-line",
+     "Obter certidão de ocorrência",
+     "Registrar boletins de ocorrência - B.O.",
+     "Solicitar apoio técnico/operacional em ocorrência de desastres",
+     "Consultar ocorrências de ferrugem asiática da soja",
+     "Solicitar verificação para ocorrências com água",
+     "ICMS - autorização para transferência de saldo credor acumulado para estabelecimento",
+     "Transferência de animal registrado no SMEPA (sistema de monitoramento de estoque de produtos agropecuários)",
+     "PROAPE - transferência de valores relativos ao incentivo fiscal pago ao produtor rural",
+     "Solicitar certidão de localização quanto ao município"
+    ],
+    "total": 12,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/24-bolitim-de-ocorrencia-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/24-bolitim-de-ocorrencia-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "consultar debitos",
+   "grupo": "erro de digitação",
+   "visitas": 5,
+   "esperado": [
+    "ipva - consulta de débito",
+    "consultar débitos"
+   ],
+   "novo": {
+    "nomes": [
+     "Consultar débitos",
+     "IPVA - consulta de débito",
+     "Solicitar Consulta",
+     "Consultar delegacias e endereços",
+     "Consultar exames ambulatorial",
+     "Consultar Fila ambulatorial",
+     "Consultar on line o trâmite das análises de solos e calcários",
+     "Consultar os estoques dos medicamentos do Componente Especializado da Assistência Farmacêutica – CEAF",
+     "Consultar tabela de prazos",
+     "Consultar tabela de preços"
+    ],
+    "total": 105,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/25-consultar-debitos-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Consultar débitos"
+    ],
+    "total": 1,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/25-consultar-debitos-antigo.webm",
+    "resultado": "1º lugar"
+   }
+  },
+  {
+   "termo": "infracao",
+   "grupo": "erro de digitação",
+   "visitas": 2,
+   "esperado": [
+    "contestar multa",
+    "auto de infração"
+   ],
+   "novo": {
+    "nomes": [
+     "Consultar Auto de Infração e Multa on-line",
+     "Solicitar atendimento os processos de autos de infração",
+     "Participar do seminário socioeducativo área animal",
+     "Apresentar defesa e/ou recurso em processo administrativo sanitário PAS",
+     "Recorrer de notificação ou autuação oriunda de fiscalização da AGEMS",
+     "Aderir ao PECOMS",
+     "Atender, Registrar e Apurar as infrações penais que configurem violência e familiar contra a mulher",
+     "Fazer pedido de acesso a informação",
+     "Fazer pedido de acesso à informação",
+     "Fazer pedido de acesso à informação"
+    ],
+    "total": 208,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/26-infracao-novo.webm",
+    "resultado": "1º lugar"
+   },
+   "antigo": {
+    "nomes": [
+     "Participar do seminário socioeducativo área animal"
+    ],
+    "total": 1,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/26-infracao-antigo.webm",
+    "resultado": "não achou"
+   }
+  },
+  {
+   "termo": "carnaval",
+   "grupo": "não deveria trazer",
+   "visitas": 0,
+   "esperado": [],
+   "novo": {
+    "nomes": [
+     "Solicitar Carteira de Visitante do Sistema Prisional",
+     "Solicitar conserto de cavalete",
+     "Solicitar deslocamento de ligação ou de cavalete de água",
+     "Solicitar levantamento de deslocamento de ligação ou de cavalete",
+     "Solicitar o atendimento equoterapêutico.",
+     "Solicitar padronização de cavalete soterrado",
+     "Cadastrar frigorífico",
+     "Solicitar inscrição no Cadastro Ambiental Rural - CARMS",
+     "Solicitar Caravana da Castração",
+     "Emitir, no formato digital, a Carteira de Identificação da Pessoa com Transtorno do Espectro Autista"
+    ],
+    "total": 13,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/27-carnaval-novo.webm",
+    "resultado": "falso positivo"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/27-carnaval-antigo.webm",
+    "resultado": "certo"
+   }
+  },
+  {
+   "termo": "de",
+   "grupo": "não deveria trazer",
+   "visitas": 0,
+   "esperado": [],
+   "novo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/28-de-novo.webm",
+    "resultado": "certo"
+   },
+   "antigo": {
+    "nomes": [
+     "2ª via de certificado de conclusão de curso",
+     "2ª via do diploma",
+     "Acessar à Carteira de Identificação Estudantil (CDIEMS)",
+     "Acessar agência virtual",
+     "Acessar cursos da Escola do SUAS/MS",
+     "Acessar dados do portal da transparência",
+     "Acessar gratuitamente programas da TV educativa (Portal da Educativa)",
+     "Acessar indicadores da atividade turística do Mato Grosso Do Sul",
+     "Acessar notícias em tempo real gratuitamente (Portal da Educativa)",
+     "Acessar o aplicativo MSGÁS (acompanhamento do consumo, emissão de 2ª via de fatura)"
+    ],
+    "total": 10,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/28-de-antigo.webm",
+    "resultado": "falso positivo"
+   }
+  },
+  {
+   "termo": "sao paulo",
+   "grupo": "não deveria trazer",
+   "visitas": 5,
+   "esperado": [],
+   "novo": {
+    "nomes": [
+     "Regime especial - frigorífico de outra UF - cadastro como substituto tributário responsável pelo pagamento da diferença de peso ou preço - frigoríficos do estado de São Paulo (Protocolo ICMS 03/88)",
+     "Autorização específica - credenciamento para remessa de alumínio a estabelecimentos de outra UF, assumindo a responsabilidade pelo pagamento do ICMS (art. 47-A, § 5º, II do Anexo III ao RICMS)",
+     "Alterar espécie do veículo para coleção - Mesmo proprietário",
+     "Solicitar pedido de acesso à processo administrativo disciplinar ou à sindicância no âmbito da Corregedoria da (SAS)",
+     "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+     "Solicitar Processo Primeira Habilitação (Permissão para Dirigir-PpD)",
+     "Solicitar Reabilitação - Permissão para Dirigir/PpD (permissionado)",
+     "Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH ou Permissão para Dirigir-PpD"
+    ],
+    "total": 8,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/29-sao-paulo-novo.webm",
+    "resultado": "falso positivo"
+   },
+   "antigo": {
+    "nomes": [
+     "Regime especial - frigorífico de outra UF - cadastro como substituto tributário responsável pelo pagamento da diferença de peso ou preço - frigoríficos do estado de São Paulo (Protocolo ICMS 03/88)"
+    ],
+    "total": 1,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/29-sao-paulo-antigo.webm",
+    "resultado": "falso positivo"
+   }
+  },
+  {
+   "termo": "aline",
+   "grupo": "não deveria trazer",
+   "visitas": 2,
+   "esperado": [],
+   "novo": {
+    "nomes": [
+     "Consultar Auto de Infração e Multa on-line",
+     "Regularizar estoque de agrotóxicos",
+     "Auto de lançamento e de imposição de multa (ALIM) - impugnação",
+     "Auto de lançamento e de imposição de multa (ALIM), mod. 1 - solicitação de lavratura",
+     "Auto de lançamento e de imposição de multa (ALIM), mod. 2 - solicitação de lavratura referente a termo de apreensão (TA), conforme art. 4º da Instrução Normativa/SAT nº 001/2020",
+     "Auto de lançamento e de imposição de multa (ALIM), mod. 2 - solicitação de lavratura referente a TVF e/ou TA - contraditório e ampla defesa",
+     "Auto de lançamento e de imposição de multa (ALIM), mod. 2 - solicitação de lavratura referente a TVF e/ou TA - parcelamento de débito fiscal",
+     "Autorização específica - percentual de valor diferenciado de MVA para produtos alimentícios (art. 6º-D do Anexo III ao RICMS) - apenas para indústrias de alimentos",
+     "Consultar on line o trâmite das análises de solos e calcários",
+     "Credenciar laboratório de alimentos e/ou água de abastecimento"
+    ],
+    "total": 75,
+    "modo": "full",
+    "erro": null,
+    "video": "videos/30-aline-novo.webm",
+    "resultado": "falso positivo"
+   },
+   "antigo": {
+    "nomes": [],
+    "total": 0,
+    "modo": "real",
+    "erro": null,
+    "video": "videos/30-aline-antigo.webm",
+    "resultado": "certo"
+   }
+  }
+ ]
+}

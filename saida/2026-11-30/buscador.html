@@ -1,0 +1,449 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buscador do portal</title>
+<style>/* @plataforma-xvia/ds-tokens 0.4.0 — cópia de dist/ds-tokens.css (guia-carta-servico/node_modules), embutida no painel do ponto de controle. */
+/* Ordem canônica das camadas. Deve ser a PRIMEIRA folha de estilo carregada pela aplicação. */
+@layer ds.primitives, ds.semantic, ds.theme, app;
+
+/* Gerado por @plataforma-xvia/ds-tokens — não editar. */
+@layer ds.primitives {
+  :root {
+    --ds-color-brand-leaf: #8ec63f; /** Verde-folha do protótipo (aro da foto no painel da área logada). */
+    --ds-color-brand-skyline: #004f9f;
+    --ds-color-brand-skyline-0: #223069;
+    --ds-color-brand-skyline-1: #222359;
+    --ds-color-brand-forest: #009d3d;
+    --ds-color-brand-forest-0: #00622f;
+    --ds-color-brand-forest-1: #007d37;
+    --ds-color-brand-golden: #ffd500;
+    --ds-color-brand-golden-0: #fdc400;
+    --ds-color-brand-golden-1: #f59c00;
+    --ds-color-primary-50: #f5f8fb;
+    --ds-color-primary-100: #e6edf5;
+    --ds-color-primary-200: #ccdcec;
+    --ds-color-primary-300: #99b9d9;
+    --ds-color-primary-400: #6695c5;
+    --ds-color-primary-500: #3372b2;
+    --ds-color-primary-600: #004f9f;
+    --ds-color-primary-700: #003f7f;
+    --ds-color-primary-800: #002f5f;
+    --ds-color-primary-900: #002040;
+    --ds-color-primary-1000: #001020;
+    --ds-color-secondary-100: #ccedd8;
+    --ds-color-secondary-200: #99dab1;
+    --ds-color-secondary-300: #66c68a;
+    --ds-color-secondary-400: #33b264;
+    --ds-color-secondary-500: #009d3d;
+    --ds-color-secondary-600: #007f31;
+    --ds-color-secondary-700: #006024;
+    --ds-color-secondary-800: #004118;
+    --ds-color-secondary-900: #00210c;
+    --ds-color-tertiary-100: #fff8cc;
+    --ds-color-tertiary-200: #fff099;
+    --ds-color-tertiary-300: #ffe866;
+    --ds-color-tertiary-400: #ffdf33;
+    --ds-color-tertiary-500: #ffd500;
+    --ds-color-tertiary-600: #ccac00;
+    --ds-color-tertiary-700: #998200;
+    --ds-color-tertiary-800: #665700;
+    --ds-color-tertiary-900: #332c00;
+    --ds-color-neutral-0: #ffffff;
+    --ds-color-neutral-100: #f9f9f9;
+    --ds-color-neutral-200: #d5d5d5;
+    --ds-color-neutral-300: #b2b2b2;
+    --ds-color-neutral-400: #8e8e8e;
+    --ds-color-neutral-500: #8e8e8d;
+    --ds-color-neutral-600: #7b7b7a;
+    --ds-color-neutral-700: #686867;
+    --ds-color-neutral-800: #565654;
+    --ds-color-neutral-900: #30302e;
+    --ds-color-neutral-1000: #1d1d1b;
+    --ds-color-neutral-1100: #000000;
+    --ds-color-green-100: #eaf6ed;
+    --ds-color-green-200: #d4eddb;
+    --ds-color-green-300: #a9dbb7;
+    --ds-color-green-400: #7ec894;
+    --ds-color-green-500: #53b670;
+    --ds-color-green-600: #28a44c;
+    --ds-color-green-700: #20833d;
+    --ds-color-green-800: #18622e;
+    --ds-color-green-900: #10421e;
+    --ds-color-green-1000: #08210f;
+    --ds-color-blue-100: #e6f5ff;
+    --ds-color-blue-200: #cdebff;
+    --ds-color-blue-300: #9cd7ff;
+    --ds-color-blue-400: #6ac2ff;
+    --ds-color-blue-500: #39aeff;
+    --ds-color-blue-600: #0d99f7;
+    --ds-color-blue-700: #067bcc;
+    --ds-color-blue-800: #045c99;
+    --ds-color-blue-900: #033e66;
+    --ds-color-blue-1000: #011f33;
+    --ds-color-yellow-100: #fff7dc;
+    --ds-color-yellow-200: #feeaa6;
+    --ds-color-yellow-300: #fddc69;
+    --ds-color-yellow-400: #fbd120;
+    --ds-color-yellow-500: #fac500;
+    --ds-color-yellow-600: #f9bb00;
+    --ds-color-yellow-700: #fbac00;
+    --ds-color-yellow-800: #fd9800;
+    --ds-color-yellow-900: #ff8600;
+    --ds-color-yellow-1000: #ff6200;
+    --ds-color-red-100: #fbe9ea;
+    --ds-color-red-200: #f6d3d5;
+    --ds-color-red-300: #eda8ab;
+    --ds-color-red-400: #bd5458;
+    --ds-color-red-500: #c83d42;
+    --ds-color-red-600: #da1e28;
+    --ds-color-red-700: #a91e23;
+    --ds-color-red-800: #7f161a;
+    --ds-color-red-900: #540f12;
+    --ds-color-red-1000: #2a0709;
+    --ds-color-orange-100: #fff3ea;
+    --ds-color-orange-200: #ffe6d5;
+    --ds-color-orange-300: #ffcdaa;
+    --ds-color-orange-400: #ffb580;
+    --ds-color-orange-500: #ff9c55;
+    --ds-color-orange-600: #ff832b;
+    --ds-color-orange-700: #cc6922;
+    --ds-color-orange-800: #994f1a;
+    --ds-color-orange-900: #663411;
+    --ds-color-orange-1000: #331a09;
+    --ds-color-purple-100: #c6a0f9;
+    --ds-color-purple-200: #b88af6;
+    --ds-color-purple-300: #aa73f3;
+    --ds-color-purple-400: #9c5df0;
+    --ds-color-purple-500: #8e48ec;
+    --ds-color-purple-600: #7c3ed0;
+    --ds-color-purple-700: #6a34b4;
+    --ds-color-purple-800: #582a97;
+    --ds-color-purple-900: #472179;
+    --ds-spacing-0: 0rem;
+    --ds-spacing-2: 0.125rem;
+    --ds-spacing-4: 0.25rem;
+    --ds-spacing-8: 0.5rem;
+    --ds-spacing-12: 0.75rem;
+    --ds-spacing-16: 1rem;
+    --ds-spacing-20: 1.25rem;
+    --ds-spacing-24: 1.5rem;
+    --ds-spacing-32: 2rem;
+    --ds-spacing-40: 2.5rem;
+    --ds-spacing-48: 3rem;
+    --ds-spacing-56: 3.5rem;
+    --ds-spacing-64: 4rem;
+    --ds-spacing-72: 4.5rem;
+    --ds-spacing-80: 5rem;
+    --ds-spacing-88: 5.5rem;
+    --ds-spacing-96: 6rem;
+    --ds-spacing-112: 7rem;
+    --ds-space-1: 0.25rem;
+    --ds-space-2: 0.5rem;
+    --ds-space-3: 0.75rem;
+    --ds-space-4: 1rem;
+    --ds-space-5: 1.5rem;
+    --ds-space-6: 2rem;
+    --ds-space-7: 3rem;
+    --ds-space-8: 4rem;
+    --ds-radius-none: 0;
+    --ds-radius-2xsm: 1px;
+    --ds-radius-1xsm: 2px;
+    --ds-radius-xsm: 4px;
+    --ds-radius-sm: 8px;
+    --ds-radius-md: 12px;
+    --ds-radius-lg: 16px;
+    --ds-radius-xlg: 20px;
+    --ds-radius-big: 32px;
+    --ds-radius-huge: 999px;
+    --ds-size-control-sm: 2.25rem;
+    --ds-size-control-md: 2.75rem;
+    --ds-size-control-lg: 3rem;
+    --ds-size-icon-sm: 1rem;
+    --ds-size-icon-md: 1.25rem;
+    --ds-size-icon-lg: 1.5rem;
+    --ds-size-icon-xl: 1.75rem;
+    --ds-size-icon-2xl: 2rem;
+    --ds-size-border-width: 1px;
+    --ds-size-focus-ring-width: 3px;
+    --ds-size-card-media-ratio: 1.7778;
+    --ds-size-bar-height: 2rem; /** Altura da faixa rasa do topo (barra de acessibilidade) na referência. */
+    --ds-size-container-padding: clamp(1.5rem, 2.2222vw, 2rem); /** Respiro lateral do conteúdo centrado: 24px em telefone, 32px a partir de 1440px de viewport. Cresce com a tela para não colar o conteúdo na borda em nenhuma largura. */
+    --ds-size-container-max: clamp(80rem, 62.5vw, 90rem); /** Largura máxima do conteúdo centrado: 1280px (1216px de conteúdo + 2 × space-6 de respiro, a medida da referência de 1440px) até ~2048px de viewport, depois cresce com a tela (62.5vw) até 1440px em ultrawide. */
+    --ds-breakpoint-mobile: 30rem; /** Abaixo de 480px: telefones. Media queries não leem custom properties — os componentes repetem o valor literal. */
+    --ds-breakpoint-tablet: 48rem; /** Abaixo de 768px: telefones e tablets pequenos; o chrome recolhe (menu, atalhos, carrossel sem botões). */
+    --ds-breakpoint-desktop: 64rem; /** Abaixo de 1024px: tablets deitados e notebooks pequenos. */
+    --ds-breakpoint-wide: 120rem; /** A partir de 1920px: ultrawide; o contêiner passa a crescer com a tela. */
+    --ds-grid-desktop-columns: 12;
+    --ds-grid-desktop-gap: 2rem;
+    --ds-grid-desktop-col-width: 4.5rem;
+    --ds-grid-desktop-padding: 7rem;
+    --ds-grid-tablet-columns: 8;
+    --ds-grid-tablet-gap: 1.25rem;
+    --ds-grid-tablet-padding: 3rem;
+    --ds-grid-mobile-columns: 4;
+    --ds-grid-mobile-gap: 1rem;
+    --ds-grid-mobile-padding: 1rem;
+    --ds-opacity-0: 0;
+    --ds-opacity-5: 0.05;
+    --ds-opacity-10: 0.1;
+    --ds-opacity-20: 0.2;
+    --ds-opacity-25: 0.25;
+    --ds-opacity-30: 0.3;
+    --ds-opacity-40: 0.4;
+    --ds-opacity-50: 0.5;
+    --ds-opacity-60: 0.6;
+    --ds-opacity-70: 0.7;
+    --ds-opacity-75: 0.75;
+    --ds-opacity-80: 0.8;
+    --ds-opacity-90: 0.9;
+    --ds-opacity-100: 1;
+    --ds-motion-duration-fast: 150ms;
+    --ds-motion-duration-base: 200ms;
+    --ds-motion-duration-slow: 300ms;
+    --ds-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1); /** Curva padrão: sai rápido e assenta devagar (movimento sutil, ADR-011). */
+    --ds-motion-easing-emphasized: cubic-bezier(0.3, 0, 0, 1);
+    --ds-font-family-heading: 'Avenir Next LT Pro', Mulish, 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; /** Títulos: Avenir Next LT Pro (licenciada, quando a aplicação a tiver) com Mulish como equivalente livre. O DS só nomeia; a aplicação carrega. */
+    --ds-font-family-sans: 'Open Sans', 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; /** Texto corrido e controles. */
+    --ds-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --ds-font-size-8: 0.5rem;
+    --ds-font-size-10: 0.625rem;
+    --ds-font-size-12: 0.75rem;
+    --ds-font-size-14: 0.875rem;
+    --ds-font-size-16: 1rem;
+    --ds-font-size-18: 1.125rem;
+    --ds-font-size-20: 1.25rem;
+    --ds-font-size-24: 1.5rem;
+    --ds-font-size-32: 2rem;
+    --ds-font-size-40: 2.5rem;
+    --ds-font-size-48: 3rem;
+    --ds-font-size-56: 3.5rem;
+    --ds-font-size-64: 4rem;
+    --ds-font-size-xs: 0.75rem;
+    --ds-font-size-sm: 0.875rem;
+    --ds-font-size-md: 1rem;
+    --ds-font-size-lg: 1.125rem;
+    --ds-font-size-xl: 1.25rem;
+    --ds-font-size-2xl: 1.5rem;
+    --ds-font-size-3xl: 2rem;
+    --ds-font-size-4xl: 2.5rem;
+    --ds-font-size-5xl: 4rem;
+    --ds-font-line-height-12: 0.75rem;
+    --ds-font-line-height-14: 0.875rem;
+    --ds-font-line-height-16: 1rem;
+    --ds-font-line-height-18: 1.125rem;
+    --ds-font-line-height-20: 1.25rem;
+    --ds-font-line-height-24: 1.5rem;
+    --ds-font-line-height-28: 1.75rem;
+    --ds-font-line-height-32: 2rem;
+    --ds-font-line-height-40: 2.5rem;
+    --ds-font-line-height-48: 3rem;
+    --ds-font-line-height-64: 4rem;
+    --ds-font-line-height-tight: 1.2;
+    --ds-font-line-height-normal: 1.55;
+    --ds-font-weight-regular: 400;
+    --ds-font-weight-medium: 500;
+    --ds-font-weight-semibold: 600;
+    --ds-font-weight-bold: 700;
+    --ds-font-weight-black: 800;
+    --ds-font-letter-spacing-caps: 0.02em;
+  }
+}
+
+/* Gerado por @plataforma-xvia/ds-tokens — não editar. */
+@layer ds.semantic {
+  :root {
+    --ds-shadow-sm: 0 2px 4px rgba(29, 29, 27, 0.08);
+    --ds-shadow-md: 0 8px 12px rgba(29, 29, 27, 0.04), 0 2px 4px rgba(29, 29, 27, 0.02);
+    --ds-color-background: var(--ds-color-neutral-0); /** Fundo da página. */
+    --ds-color-surface: var(--ds-color-neutral-0); /** Superfície de cards e painéis. */
+    --ds-color-surface-tint: var(--ds-color-primary-50); /** Faixa de destaque (busca da home). */
+    --ds-color-surface-muted: var(--ds-color-neutral-100); /** Superfície secundária. */
+    --ds-color-surface-strong: var(--ds-color-neutral-200); /** Superfície de contraste (faixa do rodapé). */
+    --ds-color-border: var(--ds-color-neutral-200);
+    --ds-color-border-strong: var(--ds-color-neutral-300);
+    --ds-color-border-accent: var(--ds-color-primary-300); /** Borda de realce (acordeão aberto, campo ativo). */
+    --ds-color-text-default: var(--ds-color-neutral-900);
+    --ds-color-text-muted: var(--ds-color-neutral-700);
+    --ds-color-action-bg: var(--ds-color-primary-600); /** Ação primária (azul). */
+    --ds-color-action-bg-hover: var(--ds-color-primary-700);
+    --ds-color-action-bg-active: var(--ds-color-primary-800);
+    --ds-color-action-fg: var(--ds-color-neutral-0);
+    --ds-color-action-soft: var(--ds-color-primary-100);
+    --ds-color-action-outline: var(--ds-color-primary-600);
+    --ds-color-action-positive-bg: var(--ds-color-secondary-600); /** Ação positiva (verde). */
+    --ds-color-action-positive-bg-hover: var(--ds-color-secondary-700);
+    --ds-color-action-positive-fg: var(--ds-color-neutral-0);
+    --ds-color-action-tertiary-bg: var(--ds-color-tertiary-500); /** Ação terciária (amarelo do brasão). */
+    --ds-color-action-tertiary-bg-hover: var(--ds-color-tertiary-600);
+    --ds-color-action-tertiary-fg: var(--ds-color-neutral-900);
+    --ds-color-action-neutral-bg: var(--ds-color-neutral-100); /** Ação neutra (cinza). */
+    --ds-color-action-neutral-bg-hover: var(--ds-color-neutral-200);
+    --ds-color-action-neutral-fg: var(--ds-color-neutral-900);
+    --ds-color-selected-bg: var(--ds-color-neutral-200); /** Fundo do item selecionado ou pressionado (segmento ativo, toggle ligado). */
+    --ds-color-selected-fg: var(--ds-color-neutral-900); /** Texto e ícone sobre selected-bg. */
+    --ds-color-accent: var(--ds-color-primary-600); /** Realce de categoria, ícones. */
+    --ds-color-accent-soft: var(--ds-color-primary-100);
+    --ds-color-accent-soft-fg: var(--ds-color-primary-900); /** Texto sobre accent-soft (pílula de telefone, realces). */
+    --ds-color-accent-tertiary-soft: var(--ds-color-tertiary-100); /** Realce amarelo suave (badge "Novo" do kit). */
+    --ds-color-accent-tertiary-soft-fg: var(--ds-color-tertiary-800); /** Texto sobre accent-tertiary-soft. */
+    --ds-color-link: var(--ds-color-primary-600);
+    --ds-color-link-hover: var(--ds-color-primary-800);
+    --ds-color-focus: var(--ds-color-tertiary-500); /** Anel de foco (amarelo do brasão). */
+    --ds-color-brand-bg: var(--ds-color-primary-600); /** Faixa institucional. */
+    --ds-color-brand-bg-strong: var(--ds-color-primary-700); /** Faixa institucional num tom mais fundo (tira do menu em telas estreitas). */
+    --ds-color-brand-border: var(--ds-color-primary-600); /** Contorno das faixas de marca: igual ao brand-bg (invisível) no tema padrão; no alto contraste é o que separa a faixa do fundo. */
+    --ds-color-brand-fg: var(--ds-color-neutral-0);
+    --ds-color-brand-accent: var(--ds-color-brand-leaf); /** Detalhe de destaque sobre a faixa de marca (aro da foto no ds-account-panel). Decorativo. */
+    --ds-color-status-success-bg: var(--ds-color-green-100);
+    --ds-color-status-success-fg: var(--ds-color-green-800);
+    --ds-color-status-warning-bg: var(--ds-color-orange-100);
+    --ds-color-status-warning-fg: var(--ds-color-orange-800);
+    --ds-color-status-danger-bg: var(--ds-color-red-100);
+    --ds-color-status-danger-fg: var(--ds-color-red-700);
+    --ds-color-status-info-bg: var(--ds-color-blue-100);
+    --ds-color-status-info-fg: var(--ds-color-blue-900);
+    --ds-color-gradient-primary: linear-gradient(180deg, var(--ds-color-brand-skyline) 0%, var(--ds-color-brand-skyline-0) 50%, var(--ds-color-brand-skyline-1) 100%);
+    --ds-color-gradient-secondary: linear-gradient(180deg, var(--ds-color-brand-forest) 0%, var(--ds-color-brand-forest-1) 50%, var(--ds-color-brand-forest-0) 100%);
+    --ds-color-gradient-tertiary: linear-gradient(180deg, var(--ds-color-brand-golden) 0%, var(--ds-color-brand-golden-0) 50%, var(--ds-color-brand-golden-1) 100%);
+    --ds-text-display-size: var(--ds-font-size-56);
+    --ds-text-display-line-height: var(--ds-font-line-height-64);
+    --ds-text-display-family: var(--ds-font-family-heading);
+    --ds-text-display-weight: var(--ds-font-weight-bold);
+    --ds-text-heading-1-size: var(--ds-font-size-40);
+    --ds-text-heading-1-line-height: var(--ds-font-line-height-48);
+    --ds-text-heading-1-family: var(--ds-font-family-heading);
+    --ds-text-heading-1-weight: var(--ds-font-weight-bold);
+    --ds-text-heading-2-size: var(--ds-font-size-32);
+    --ds-text-heading-2-line-height: var(--ds-font-line-height-48);
+    --ds-text-heading-2-family: var(--ds-font-family-heading);
+    --ds-text-heading-2-weight: var(--ds-font-weight-bold);
+    --ds-text-heading-3-size: var(--ds-font-size-24);
+    --ds-text-heading-3-line-height: var(--ds-font-line-height-40);
+    --ds-text-heading-3-family: var(--ds-font-family-heading);
+    --ds-text-heading-3-weight: var(--ds-font-weight-bold);
+    --ds-text-heading-4-size: var(--ds-font-size-20);
+    --ds-text-heading-4-line-height: var(--ds-font-line-height-28);
+    --ds-text-heading-4-family: var(--ds-font-family-heading);
+    --ds-text-heading-4-weight: var(--ds-font-weight-bold);
+    --ds-text-heading-5-size: var(--ds-font-size-16);
+    --ds-text-heading-5-line-height: var(--ds-font-line-height-24);
+    --ds-text-heading-5-family: var(--ds-font-family-heading);
+    --ds-text-heading-5-weight: var(--ds-font-weight-bold);
+    --ds-text-body-small-size: var(--ds-font-size-14);
+    --ds-text-body-small-line-height: var(--ds-font-line-height-20);
+    --ds-text-body-small-family: var(--ds-font-family-sans);
+    --ds-text-body-small-weight: var(--ds-font-weight-regular);
+    --ds-text-body-medium-size: var(--ds-font-size-16);
+    --ds-text-body-medium-line-height: var(--ds-font-line-height-24);
+    --ds-text-body-medium-family: var(--ds-font-family-sans);
+    --ds-text-body-medium-weight: var(--ds-font-weight-regular);
+    --ds-text-body-large-size: var(--ds-font-size-20);
+    --ds-text-body-large-line-height: var(--ds-font-line-height-28);
+    --ds-text-body-large-family: var(--ds-font-family-sans);
+    --ds-text-body-large-weight: var(--ds-font-weight-regular);
+    --ds-text-tiny-size: var(--ds-font-size-12);
+    --ds-text-tiny-line-height: var(--ds-font-line-height-16);
+    --ds-text-tiny-family: var(--ds-font-family-sans);
+    --ds-text-tiny-weight: var(--ds-font-weight-regular);
+    --ds-text-uppercase-size: var(--ds-font-size-14);
+    --ds-text-uppercase-line-height: var(--ds-font-line-height-20);
+    --ds-text-uppercase-family: var(--ds-font-family-sans);
+    --ds-text-uppercase-weight: var(--ds-font-weight-semibold);
+  }
+}
+
+/* Camada de tema: vazia por padrão. Na última fase, GET /theme/active.css do CMS preenche @layer ds.theme com as custom properties de theme-allowlist.json. */
+@layer ds.theme {
+}
+</style>
+<style>
+/* tema claro fixo, só tokens do Design System MS (ds-tokens.css) */
+:root{color-scheme:light;--azul:var(--ds-color-brand-skyline);--verde:var(--ds-color-brand-forest-0);
+--fundo:var(--ds-color-surface-tint);--card:var(--ds-color-surface);--texto:var(--ds-color-text-default);
+--suave:var(--ds-color-text-muted);--linha:var(--ds-color-border)}
+*{box-sizing:border-box}body{margin:0;font-family:var(--ds-font-family-sans);font-size:16px;line-height:1.5;background:var(--fundo);color:var(--texto)}
+h1,h2,h3{font-family:var(--ds-font-family-heading)}
+main{max-width:1100px;margin:0 auto;padding:16px}h1{color:var(--azul);margin:.2em 0;font-size:1.6em}
+header.faixa{height:6px;background:linear-gradient(90deg,var(--ds-color-brand-skyline) 0 40%,var(--ds-color-brand-forest) 40% 70%,var(--ds-color-brand-golden) 70% 85%,var(--ds-color-brand-leaf) 85%)}
+.sub{color:var(--suave);margin:0 0 16px}a{color:var(--azul)}nav{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+nav button{border:1px solid var(--linha);background:var(--card);color:var(--texto);padding:8px 14px;border-radius:20px;cursor:pointer;font:inherit}
+nav button[aria-selected=true]{background:var(--azul);color:#fff;border-color:var(--azul)}
+section{display:none}section.ativa{display:block}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.kpi{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:16px}
+.kpi b{display:block;font-size:2.6em;line-height:1.1}.kpi.novo b{color:var(--verde)}
+.frase{font-size:1.15em;background:var(--card);border-left:4px solid var(--azul);padding:12px 16px;border-radius:8px}
+.rolar{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{border-bottom:1px solid var(--linha);padding:8px;text-align:left;vertical-align:top}
+th{background:var(--azul);color:#fff}ol{margin:4px 0 0;padding-left:18px;font-size:.88em}li.alvo{font-weight:700;color:var(--verde)}
+.selo{display:inline-block;padding:1px 8px;border-radius:var(--ds-radius-huge);font-size:.82em;font-weight:600}
+.ok{background:var(--ds-color-status-success-bg);color:var(--ds-color-status-success-fg)}
+.meio{background:var(--ds-color-status-warning-bg);color:var(--ds-color-status-warning-fg)}
+.ruim{background:var(--ds-color-status-danger-bg);color:var(--ds-color-status-danger-fg)}
+.vazio{color:var(--suave);font-size:.88em}small{color:var(--suave)}
+.aviso{background:var(--ds-color-status-warning-bg);color:var(--ds-color-status-warning-fg);padding:10px;border-radius:var(--ds-radius-sm)}
+article{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:12px 16px;margin-bottom:10px}
+article h3{margin:.2em 0;color:var(--azul);font-size:1.05em}
+td video{display:block;width:100%;max-width:420px;margin-top:8px;border:1px solid var(--linha);border-radius:var(--ds-radius-sm);background:var(--ds-color-neutral-100)}
+a.abrir{display:inline-block;margin-top:4px;font-size:.85em}
+#roteiro li{margin:8px 0}#roteiro input{transform:scale(1.3);margin-right:6px}
+</style></head><body><header class="faixa"></header><main>
+<h1>Buscador do portal: antigo × novo</h1>
+<p class="sub">Teste de 30/11/2026 com 30 buscas reais do portal antigo (Matomo, jun a nov/2026).
+PBI <a href="https://tfs.sgi.ms.gov.br/tfs/Global/XVIA/_workitems/edit/1384469" target="_blank">#1384469</a>.</p>
+
+<nav role="tablist">
+<button role="tab" data-aba="placar" aria-selected="true">Placar</button>
+<button role="tab" data-aba="buscas">Busca por busca</button>
+<button role="tab" data-aba="como">Como funciona</button>
+<button role="tab" data-aba="roteiro">Roteiro para testar</button>
+<button role="tab" data-aba="evolucao">Evolução sem IA</button>
+</nav>
+
+<section id="placar" class="ativa">
+<p class="frase">O buscador novo acerta <b>22 de 30</b> buscas; o antigo acertava <b>18</b>.
+Ainda falha em: &quot;ipva&quot; (9841 visitas), &quot;rg&quot; (165 visitas), &quot;sao paulo&quot; (5 visitas), &quot;matrícula escolar&quot; (4 visitas), &quot;2 via do rg&quot; (3 visitas), &quot;indetidade&quot; (2 visitas), &quot;aline&quot; (2 visitas), &quot;carnaval&quot; (0 visitas).</p>
+<div class="kpis">
+<div class="kpi"><small>Antigo (www.ms.gov.br)</small><b>18/30</b>acertos no top 3</div>
+<div class="kpi novo"><small>Novo (portal X-VIA, dev)</small><b>22/30</b>acertos no top 3</div>
+<div class="kpi"><small>Novo traz o que não devia</small><b>3</b>de 4 buscas sem sentido</div>
+</div>
+<h2>Por tipo de busca</h2>
+<div class="rolar"><table><tr><th>Tipo</th><th>Antigo</th><th>Novo</th><th>Buscas</th></tr><tr><td>frequente</td><td>10</td><td>10</td><td>12</td></tr><tr><td>frase do cidadão</td><td>5</td><td>6</td><td>8</td></tr><tr><td>erro de digitação</td><td>1</td><td>5</td><td>6</td></tr><tr><td>não deveria trazer</td><td>2</td><td>1</td><td>4</td></tr></table></div>
+<p><small>Acerto = o serviço certo aparece entre os 3 primeiros ou, nas buscas sem sentido, nada aparece.
+O antigo é o <b>portal real</b> (www.ms.gov.br): o resultado foi lido da tela durante a gravação. O novo foi chamado no ambiente de desenvolvimento (portal.dev.pgd.ms.gov.br).
+Cada busca tem o vídeo dos dois portais na aba "Busca por busca".</small></p>
+</section>
+
+<section id="buscas"><div class="rolar"><table>
+<tr><th>Busca</th><th>Serviço esperado</th><th>Antigo (3 primeiros)</th><th>Novo (3 primeiros)</th></tr><tr><td><b>inscrição estadual</b><br><small>frequente · 10025 visitas</small></td><td><small>(ccis) - inscrição de empresas ou (cap) - inscrição de produtor rural</small></td><td><span class="selo meio">até o 10º</span><ol><li>Cadastro da agropecuária (CAP) - baixa da inscrição estadual</li><li>Cadastro da agropecuária (CAP) - inscrição de apicultor e de meliponicultor</li><li>Cadastro da agropecuária (CAP) - inscrição de pescador profissional</li></ol><video src="videos/01-inscricao-estadual-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/01-inscricao-estadual-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">top 3</span><small> 357 result.</small><ol><li>Cancelamento ou suspensão de inscrição estadual de terceiro no cadastro</li><li>Cadastro da agropecuária (CAP) - inscrição estadual provisória para produtor rural em processo de regularização fundiária, assentamento, posse ou propriedade litigiosa</li><li class="alvo">Cadastro do comércio, indústria e serviços (CCIS) - inscrição de empresas</li></ol><video src="videos/01-inscricao-estadual-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/01-inscricao-estadual-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>ipva</b><br><small>frequente · 9841 visitas</small></td><td><small>ipva - consulta de débito ou ipva ou licenciamento - emitir boleto ou emitir boleto para pagar ipva ou licenciamento</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa</li><li>IPVA - alegação/comunicação de venda de veículo</li><li>IPVA - cancelamento de débito - apreensão</li></ol><video src="videos/02-ipva-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/02-ipva-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ruim">não achou</span><small> 27 result.</small><ol><li>IPVA - redução da base de cálculo do IPVA para veículos de frotista</li><li>IPVA - redução para pessoa com deficiência (PcD)</li><li>IPVA - troca de veículo - redução para pessoa com deficiência (PcD)</li></ol><video src="videos/02-ipva-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/02-ipva-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>procon</b><br><small>frequente · 3102 visitas</small></td><td><small>procon/ms</small></td><td><span class="selo ok">top 3</span><ol><li>Bloquear ligações de telemarketing</li><li class="alvo">Solicitar atendimento no Procon/MS</li><li class="alvo">Solicitar fiscalização Procon/MS</li></ol><video src="videos/03-procon-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/03-procon-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 280 result.</small><ol><li class="alvo">Solicitar fiscalização Procon/MS</li><li class="alvo">Solicitar atendimento no Procon/MS</li><li>Analisar processos de segurança contra incêndio e pânico PSCIP</li></ol><video src="videos/03-procon-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/03-procon-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>substituição tributária</b><br><small>frequente · 2517 visitas</small></td><td><small>substituição tributária ou substituto tributário</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Declaração de Substituição Tributária, Diferencial de Alíquotas e Antecipação (DeSTDA) - entrega e retificação</li><li class="alvo">ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)</li><li>ICMS ST - pedido de ressarcimento - Subanexo II ao Anexo III do RICMS</li></ol><video src="videos/04-substituicao-tributaria-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/04-substituicao-tributaria-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 76 result.</small><ol><li class="alvo">Regime especial - substituto tributário do ICMS devido sobre autopeças adquiridas em outra Unidade da Federação - apenas para atacadistas/distribuidoras de autopeças (art. 4º, I, c, 4 do Anexo V ao RICMS e art. 5º do Decreto nº 14.383/2016)</li><li class="alvo">Solicitar opção de pagamento da apuração do ICMS - Substituição Tributária - Resolução SEFAZ nº 3.157/2021</li><li class="alvo">Regime especial - dilatação de prazo para pagamento, por período quinzenal, do ICMS substituição tributária devido na entrada de mercadorias no estado de MS (art. 4º, I, b do Anexo V ao RICMS)</li></ol><video src="videos/04-substituicao-tributaria-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/04-substituicao-tributaria-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>itcd</b><br><small>frequente · 1141 visitas</small></td><td><small>itcd</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Demonstrativos de PPD de ICMS e ITCD</li><li class="alvo">ITCD - concessão de desconto de 30% no pagamento do ITCD incidente sobre doações de bens e direitos</li><li class="alvo">ITCD - pedido de parcelamento de débito (PPD)</li></ol><video src="videos/05-itcd-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/05-itcd-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 25 result.</small><ol><li class="alvo">ITCD - concessão de desconto de 30% no pagamento do ITCD incidente sobre doações de bens e direitos</li><li class="alvo">ITCD - solicitação de alteração de e-mail vinculado à declaração de ITCD</li><li class="alvo">ITCD - solicitação de atualização de DAEMS referente à Declaração de ITCD</li></ol><video src="videos/05-itcd-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/05-itcd-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>autoparcelamento</b><br><small>frequente · 901 visitas</small></td><td><small>autoparcelamento</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Pedido de parcelamento de débito (PPD) de IPVA - exercícios anteriores (autoparcelamento)</li><li class="alvo">Pedido de parcelamento de débito (PPD) relativo ao ICMS - autoparcelamento</li></ol><video src="videos/06-autoparcelamento-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/06-autoparcelamento-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 58 result.</small><ol><li class="alvo">Pedido de parcelamento de débito (PPD) de IPVA - exercícios anteriores (autoparcelamento)</li><li class="alvo">Pedido de parcelamento de débito (PPD) relativo ao ICMS - autoparcelamento</li><li>Auto de lançamento e de imposição de multa (ALIM), mod. 2 - solicitação de lavratura referente a TVF e/ou TA - parcelamento de débito fiscal</li></ol><video src="videos/06-autoparcelamento-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/06-autoparcelamento-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>licenciamento</b><br><small>frequente · 352 visitas</small></td><td><small>emitir guia de licenciamento anual ou ipva ou licenciamento - emitir boleto ou emitir boleto para pagar ipva ou licenciamento</small></td><td><span class="selo ok">top 3</span><ol><li>Descentralizar o licenciamento ambiental</li><li class="alvo">Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa</li><li>Emitir documento anual do veículo (CRLV-e)</li></ol><video src="videos/07-licenciamento-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/07-licenciamento-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 215 result.</small><ol><li class="alvo">Emitir guia de licenciamento anual</li><li>Descentralizar o licenciamento ambiental</li><li>Emitir documento anual do veículo (CRLV-e)</li></ol><video src="videos/07-licenciamento-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/07-licenciamento-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>nota fiscal</b><br><small>frequente · 194 visitas</small></td><td><small>nota fiscal</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Nota fiscal avulsa eletrônica (NFA-e) - cancelamento dentro do prazo de 144h</li><li class="alvo">Nota fiscal avulsa eletrônica (NFA-e) - cancelamento extemporâneo</li><li class="alvo">Nota fiscal avulsa eletrônica (NFA-e) - emissão</li></ol><video src="videos/08-nota-fiscal-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/08-nota-fiscal-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 169 result.</small><ol><li class="alvo">Nota fiscal de energia elétrica eletrônica (NF3-e), modelo 66 - credenciamento</li><li class="alvo">Nota fiscal de produtor, série especial (NFP/SE) - desbloqueio para impressão de formulário</li><li class="alvo">Nota fiscal eletrônica (NF-e), modelo 55 - credenciamento</li></ol><video src="videos/08-nota-fiscal-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/08-nota-fiscal-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>rg</b><br><small>frequente · 165 visitas</small></td><td><small>solicitar carteira de identidade</small></td><td><span class="selo ruim">não achou</span><ol><li>Acessar agência virtual</li><li>Acessar o aplicativo MSGÁS (acompanhamento do consumo, emissão de 2ª via de fatura)</li><li>Aderir à fatura de consumo online</li></ol><video src="videos/09-rg-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/09-rg-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ruim">não achou</span><small> 626 result.</small><ol><li>Pedido de Declaração de Tempo de Contribuição ao RGPS (DTC)</li><li>Realização de cursos, palestras e formações em Direitos Humanos</li><li>Acessar notícias em tempo real gratuitamente (Portal da Educativa)</li></ol><video src="videos/09-rg-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/09-rg-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>cnh</b><br><small>frequente · 109 visitas</small></td><td><small>carteira nacional de habilitação ou cnh</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Atualizar endereço de condutor (CNH/PPD)</li><li>Curso Teórico de Primeira Habilitação</li><li class="alvo">Emitir certidão de prontuário da carteira nacional de habilitação</li></ol><video src="videos/10-cnh-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/10-cnh-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 657 result.</small><ol><li class="alvo">Participar do Programa CNH MS Social</li><li class="alvo">Pedir Renovação da Carteira Nacional de Habilitação - CNH</li><li class="alvo">Solicitar adição de categoria na Carteira Nacional de Habilitação - CNH</li></ol><video src="videos/10-cnh-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/10-cnh-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>boletim de ocorrência</b><br><small>frequente · 24 visitas</small></td><td><small>boletim de ocorrência ou boletins de ocorrência</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Registrar boletim de ocorrências on-line</li></ol><video src="videos/11-boletim-de-ocorrencia-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/11-boletim-de-ocorrencia-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 15 result.</small><ol><li class="alvo">Registrar boletim de ocorrências on-line</li><li class="alvo">Registrar boletins de ocorrência - B.O.</li><li>Obter certidão de ocorrência</li></ol><video src="videos/11-boletim-de-ocorrencia-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/11-boletim-de-ocorrencia-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>histórico escolar</b><br><small>frequente · 17 visitas</small></td><td><small>histórico escolar</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Processo seletivo permanente – histórico escolar</li><li class="alvo">Solicitar 2ª via – Certificados, Diplomas, Histórico Escolar</li><li class="alvo">Solicitar 2ª via – Certificados, Diplomas, Histórico Escolar e Declarações</li></ol><video src="videos/12-historico-escolar-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/12-historico-escolar-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 50 result.</small><ol><li class="alvo">Solicitar 2ª via – Certificados, Diplomas, Histórico Escolar</li><li class="alvo">Solicitar 2ª via – Certificados, Diplomas, Histórico Escolar e Declarações</li><li class="alvo">Processo seletivo permanente – histórico escolar</li></ol><video src="videos/12-historico-escolar-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/12-historico-escolar-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>pagar licenciamento</b><br><small>frase do cidadão · 19 visitas</small></td><td><small>emitir guia de licenciamento anual ou ipva ou licenciamento - emitir boleto ou emitir boleto para pagar ipva ou licenciamento</small></td><td><span class="selo ruim">não achou</span><span class="vazio">nada</span><video src="videos/13-pagar-licenciamento-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/13-pagar-licenciamento-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">top 3</span><small> 129 result.</small><ol><li>Pagar contribuição previdenciária – servidor em licença para trato de interesse particular (TIP)</li><li>Pagar contribuição previdenciária – servidor em licença para acompanhamento de cônjuge (L.A.C.)</li><li class="alvo">Emitir guia de licenciamento anual</li></ol><video src="videos/13-pagar-licenciamento-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/13-pagar-licenciamento-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>2 via do rg</b><br><small>frase do cidadão · 3 visitas</small></td><td><small>solicitar carteira de identidade</small></td><td><span class="selo ruim">não achou</span><span class="vazio">nada</span><video src="videos/14-2-via-do-rg-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/14-2-via-do-rg-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ruim">não achou</span><small> 258 result.</small><ol><li>2ª via do diploma</li><li>Solicitar 2ª via de conta</li><li>Solicitar Segunda Via da Carteira Nacional de Habilitação - CNH ou Permissão para Dirigir-PpD</li></ol><video src="videos/14-2-via-do-rg-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/14-2-via-do-rg-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>carteirinha de visitante</b><br><small>frase do cidadão · 9 visitas</small></td><td><small>carteira de visitante do sistema prisional</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Solicitar Carteira de Visitante do Sistema Prisional</li></ol><video src="videos/15-carteirinha-de-visitante-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/15-carteirinha-de-visitante-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 25 result.</small><ol><li class="alvo">Solicitar Carteira de Visitante do Sistema Prisional</li><li>Visitar Bioparque Pantanal</li><li>Solicitar credenciamento de visitante ao socioeducando</li></ol><video src="videos/15-carteirinha-de-visitante-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/15-carteirinha-de-visitante-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>antecedentes criminais</b><br><small>frase do cidadão · 4 visitas</small></td><td><small>certidão de antecedentes criminais</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Emitir certidão de antecedentes criminais</li></ol><video src="videos/16-antecedentes-criminais-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/16-antecedentes-criminais-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 6 result.</small><ol><li class="alvo">Emitir certidão de antecedentes criminais</li><li>Solicitar cópia de laudos periciais</li><li>Registrar boletins de ocorrência - B.O.</li></ol><video src="videos/16-antecedentes-criminais-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/16-antecedentes-criminais-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>matrícula escolar</b><br><small>frase do cidadão · 4 visitas</small></td><td><small>solicitar matrícula ou confirmar continuidade em escola</small></td><td><span class="selo ruim">não achou</span><span class="vazio">nada</span><video src="videos/17-matricula-escolar-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/17-matricula-escolar-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo meio">até o 10º</span><small> 76 result.</small><ol><li>Concorrer ao Prêmio Sul-Mato-Grossense de Inovação na Gestão Pública</li><li>Acessar cursos da Escola do SUAS/MS</li><li>Oferecer parceria de descontos para servidores estaduais</li></ol><video src="videos/17-matricula-escolar-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/17-matricula-escolar-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>comunicação de venda</b><br><small>frase do cidadão · 1 visitas</small></td><td><small>comunicar venda de veículo ou comunicação de venda de veículo</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">IPVA - alegação/comunicação de venda de veículo</li></ol><video src="videos/18-comunicacao-de-venda-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/18-comunicacao-de-venda-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 74 result.</small><ol><li class="alvo">IPVA - alegação/comunicação de venda de veículo</li><li class="alvo">Comunicar venda de veículo</li><li>Autorização específica - crédito presumido incidente nas operações com energia elétrica e serviços de comunicação</li></ol><video src="videos/18-comunicacao-de-venda-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/18-comunicacao-de-venda-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>consultar débitos</b><br><small>frase do cidadão · 5 visitas</small></td><td><small>ipva - consulta de débito ou consultar débitos</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Consultar débitos</li><li class="alvo">IPVA - consulta de débito</li></ol><video src="videos/19-consultar-debitos-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/19-consultar-debitos-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 105 result.</small><ol><li class="alvo">Consultar débitos</li><li class="alvo">IPVA - consulta de débito</li><li>Solicitar Consulta</li></ol><video src="videos/19-consultar-debitos-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/19-consultar-debitos-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>certidão negativa</b><br><small>frase do cidadão · 3 visitas</small></td><td><small>certidão negativa de débitos</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)</li><li>Orientações para solicitação de certidão negativa de tombamento</li><li>Solicitar declaração negativa relativo a multa ambiental</li></ol><video src="videos/20-certidao-negativa-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/20-certidao-negativa-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 27 result.</small><ol><li class="alvo">Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)</li><li class="alvo">Solicitar emissão de certidão negativa de débitos</li><li>Orientações para solicitação de certidão negativa de tombamento</li></ol><video src="videos/20-certidao-negativa-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/20-certidao-negativa-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>indetidade</b><br><small>erro de digitação · 2 visitas</small></td><td><small>solicitar carteira de identidade</small></td><td><span class="selo ruim">não achou</span><span class="vazio">nada</span><video src="videos/21-indetidade-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/21-indetidade-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo meio">até o 10º</span><small> 85 result.</small><ol><li>Programa de mobilidade internacional</li><li>Pesquisar viabilidade</li><li>Solicitar reconhecimento de identidade de gênero nos documentos acadêmicos</li></ol><video src="videos/21-indetidade-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/21-indetidade-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>carteira de indentidade</b><br><small>erro de digitação · 2 visitas</small></td><td><small>solicitar carteira de identidade</small></td><td><span class="selo ruim">não achou</span><span class="vazio">nada</span><video src="videos/22-carteira-de-indentidade-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/22-carteira-de-indentidade-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 28 result.</small><ol><li class="alvo">Solicitar carteira de identidade</li><li>Solicitar emissão de Carteira de Identidade Funcional</li><li>Emitir, no formato digital, a Carteira de Identificação da Pessoa com Transtorno do Espectro Autista</li></ol><video src="videos/22-carteira-de-indentidade-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/22-carteira-de-indentidade-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>licenciamnto de veiculo</b><br><small>erro de digitação · 2 visitas</small></td><td><small>emitir guia de licenciamento anual ou ipva ou licenciamento - emitir boleto ou emitir boleto para pagar ipva ou licenciamento ou documento anual do veículo</small></td><td><span class="selo ruim">não achou</span><span class="vazio">nada</span><video src="videos/23-licenciamnto-de-veiculo-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/23-licenciamnto-de-veiculo-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 35 result.</small><ol><li class="alvo">Emitir documento anual do veículo (CRLV-e)</li><li>Liberação de gravame em CRLV em razão de aquisição de veículo adquirido com benefício fiscal</li><li>Fazer transferência digital de veículo</li></ol><video src="videos/23-licenciamnto-de-veiculo-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/23-licenciamnto-de-veiculo-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>bolitim de ocorrencia</b><br><small>erro de digitação · 1 visitas</small></td><td><small>boletim de ocorrência ou boletins de ocorrência</small></td><td><span class="selo ruim">não achou</span><span class="vazio">nada</span><video src="videos/24-bolitim-de-ocorrencia-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/24-bolitim-de-ocorrencia-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 12 result.</small><ol><li class="alvo">Registrar boletim de ocorrências on-line</li><li>Obter certidão de ocorrência</li><li class="alvo">Registrar boletins de ocorrência - B.O.</li></ol><video src="videos/24-bolitim-de-ocorrencia-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/24-bolitim-de-ocorrencia-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>consultar debitos</b><br><small>erro de digitação · 5 visitas</small></td><td><small>ipva - consulta de débito ou consultar débitos</small></td><td><span class="selo ok">1º lugar</span><ol><li class="alvo">Consultar débitos</li></ol><video src="videos/25-consultar-debitos-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/25-consultar-debitos-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 105 result.</small><ol><li class="alvo">Consultar débitos</li><li class="alvo">IPVA - consulta de débito</li><li>Solicitar Consulta</li></ol><video src="videos/25-consultar-debitos-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/25-consultar-debitos-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>infracao</b><br><small>erro de digitação · 2 visitas</small></td><td><small>contestar multa ou auto de infração</small></td><td><span class="selo ruim">não achou</span><ol><li>Participar do seminário socioeducativo área animal</li></ol><video src="videos/26-infracao-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/26-infracao-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">1º lugar</span><small> 208 result.</small><ol><li class="alvo">Consultar Auto de Infração e Multa on-line</li><li>Solicitar atendimento os processos de autos de infração</li><li>Participar do seminário socioeducativo área animal</li></ol><video src="videos/26-infracao-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/26-infracao-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>carnaval</b><br><small>não deveria trazer · 0 visitas</small></td><td><small>nada</small></td><td><span class="selo ok">certo</span><span class="vazio">nada</span><video src="videos/27-carnaval-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/27-carnaval-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ruim">falso positivo</span><small> 13 result.</small><ol><li>Solicitar Carteira de Visitante do Sistema Prisional</li><li>Solicitar conserto de cavalete</li><li>Solicitar deslocamento de ligação ou de cavalete de água</li></ol><video src="videos/27-carnaval-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/27-carnaval-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>de</b><br><small>não deveria trazer · 0 visitas</small></td><td><small>nada</small></td><td><span class="selo ruim">falso positivo</span><ol><li>2ª via de certificado de conclusão de curso</li><li>2ª via do diploma</li><li>Acessar à Carteira de Identificação Estudantil (CDIEMS)</li></ol><video src="videos/28-de-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/28-de-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ok">certo</span><small> 0 result.</small><span class="vazio">nada</span><video src="videos/28-de-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/28-de-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>sao paulo</b><br><small>não deveria trazer · 5 visitas</small></td><td><small>nada</small></td><td><span class="selo ruim">falso positivo</span><ol><li>Regime especial - frigorífico de outra UF - cadastro como substituto tributário responsável pelo pagamento da diferença de peso ou preço - frigoríficos do estado de São Paulo (Protocolo ICMS 03/88)</li></ol><video src="videos/29-sao-paulo-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/29-sao-paulo-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ruim">falso positivo</span><small> 8 result.</small><ol><li>Regime especial - frigorífico de outra UF - cadastro como substituto tributário responsável pelo pagamento da diferença de peso ou preço - frigoríficos do estado de São Paulo (Protocolo ICMS 03/88)</li><li>Autorização específica - credenciamento para remessa de alumínio a estabelecimentos de outra UF, assumindo a responsabilidade pelo pagamento do ICMS (art. 47-A, § 5º, II do Anexo III ao RICMS)</li><li>Alterar espécie do veículo para coleção - Mesmo proprietário</li></ol><video src="videos/29-sao-paulo-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/29-sao-paulo-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr><tr><td><b>aline</b><br><small>não deveria trazer · 2 visitas</small></td><td><small>nada</small></td><td><span class="selo ok">certo</span><span class="vazio">nada</span><video src="videos/30-aline-antigo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/30-aline-antigo.webm" target="_blank">abrir vídeo em tela cheia</a></td><td><span class="selo ruim">falso positivo</span><small> 75 result.</small><ol><li>Consultar Auto de Infração e Multa on-line</li><li>Regularizar estoque de agrotóxicos</li><li>Auto de lançamento e de imposição de multa (ALIM) - impugnação</li></ol><video src="videos/30-aline-novo.webm" controls preload="metadata" muted playsinline></video><a class="abrir" href="videos/30-aline-novo.webm" target="_blank">abrir vídeo em tela cheia</a></td></tr>
+</table></div><p><small>Em verde, o serviço esperado. "não achou" = fora dos 10 primeiros.</small></p></section>
+
+<section id="como">
+<h2>Antigo</h2><p>Procura o termo como foi digitado, como um bloco, no título, no nome popular, na palavra-chave e no órgão.
+Mostra em ordem alfabética. Não aceita erro de digitação e não sabe o que é mais importante.</p>
+<h2>Novo</h2><p>Tira acento, descarta palavras vazias ("de", "para"), procura palavra por palavra, aceita erro de digitação
+e dá nota: acertar no nome ou na palavra-chave da carta vale mais que acertar na descrição. Mostra da maior nota para a menor.</p>
+<p>Detalhes: <code>docs/as-is-eds.md</code> e <code>docs/como-funciona.md</code>.</p>
+</section>
+
+<section id="roteiro">
+<p>Abra o portal novo, digite cada busca e marque se o serviço esperado aparece entre os 3 primeiros.
+As marcações ficam só neste navegador.</p>
+<ol id="roteiro"><li><label><input type="checkbox" data-k="ipva"> <b>ipva</b> — deve aparecer: ipva - consulta de débito ou ipva ou licenciamento - emitir boleto ou emitir boleto para pagar ipva ou licenciamento</label></li><li><label><input type="checkbox" data-k="rg"> <b>rg</b> — deve aparecer: solicitar carteira de identidade</label></li><li><label><input type="checkbox" data-k="pagar licenciamento"> <b>pagar licenciamento</b> — deve aparecer: emitir guia de licenciamento anual ou ipva ou licenciamento - emitir boleto ou emitir boleto para pagar ipva ou licenciamento</label></li><li><label><input type="checkbox" data-k="bolitim de ocorrencia"> <b>bolitim de ocorrencia</b> — deve aparecer: boletim de ocorrência ou boletins de ocorrência</label></li><li><label><input type="checkbox" data-k="carteira de indentidade"> <b>carteira de indentidade</b> — deve aparecer: solicitar carteira de identidade</label></li><li><label><input type="checkbox" data-k="matrícula escolar"> <b>matrícula escolar</b> — deve aparecer: solicitar matrícula ou confirmar continuidade em escola</label></li><li><label><input type="checkbox" data-k="certidão negativa"> <b>certidão negativa</b> — deve aparecer: certidão negativa de débitos</label></li><li><label><input type="checkbox" data-k="comunicação de venda"> <b>comunicação de venda</b> — deve aparecer: comunicar venda de veículo ou comunicação de venda de veículo</label></li><li><label><input type="checkbox" data-k="infracao"> <b>infracao</b> — deve aparecer: contestar multa ou auto de infração</label></li><li><label><input type="checkbox" data-k="carnaval"> <b>carnaval</b> — deve aparecer: nenhum serviço</label></li></ol><p id="conta"></p>
+</section>
+
+<section id="evolucao">
+<p class="frase">Dá para melhorar sem IA, só com o que a carta e o Matomo já têm.
+O teste deste projeto mede cada mudança: roda de novo e o placar mostra se melhorou.</p>
+<article><h3>Pôr o nome popular da carta na busca, com o mesmo peso do nome</h3><p>A carta da carteira de identidade já diz &quot;fazer RG&quot; no nome popular, mas o buscador novo não lê esse campo.</p><p><small><b>Buscas do teste que resolve:</b> rg, 2 via do rg<br><b>Quem faz:</b> X-VIA codifica (1 linha no índice). Nenhum cadastro novo.</small></p></article><article><h3>Desempatar pelos acessos da carta</h3><p>Quando vários serviços têm a palavra no nome (os 27 de IPVA), o mais acessado no Matomo vem primeiro.</p><p><small><b>Buscas do teste que resolve:</b> ipva<br><b>Quem faz:</b> SGD manda os acessos por carta (Matomo); X-VIA soma ao score.</small></p></article><article><h3>Curar as palavras-chave a partir das buscas do Matomo, todo mês</h3><p>Pegar as buscas mais feitas e as que não levaram a clique e pôr o termo do cidadão na palavra-chave da carta certa.</p><p><small><b>Buscas do teste que resolve:</b> rg, indetidade, matrícula escolar<br><b>Quem faz:</b> SGD e órgão curam no CMS. Sem código.</small></p></article><article><h3>Sinônimos e siglas</h3><p>Uma lista curta e mantida pela SGD: RG = carteira de identidade = CIN; CNH = habilitação; IE = inscrição estadual.</p><p><small><b>Buscas do teste que resolve:</b> rg, 2 via do rg, indetidade<br><b>Quem faz:</b> SGD mantém a lista; X-VIA liga no dicionário de busca.</small></p></article><article><h3>Apertar a tolerância a erro em palavra curta</h3><p>Hoje &quot;carnaval&quot; traz &quot;cavalete&quot; e &quot;aline&quot; traz &quot;multa&quot;. Exigir semelhança maior quando nenhuma palavra casa de verdade.</p><p><small><b>Buscas do teste que resolve:</b> carnaval, aline, sao paulo<br><b>Quem faz:</b> X-VIA ajusta os limites (wthresh) e o teste deste projeto confere.</small></p></article><article><h3>Mostrar categoria e órgão como filtro na página de resultado</h3><p>O gateway já aceita categoria e órgão. Com o filtro na tela, quem busca &quot;nota fiscal&quot; (22 serviços) chega mais rápido.</p><p><small><b>Buscas do teste que resolve:</b> nota fiscal, inscrição estadual<br><b>Quem faz:</b> X-VIA (tela do portal). Dado já existe na carta.</small></p></article>
+</section>
+</main>
+<script>
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));
+ document.querySelectorAll('section').forEach(s=>s.classList.toggle('ativa',s.id===b.dataset.aba));});
+const caixas=[...document.querySelectorAll('#roteiro input')];
+function conta(){document.getElementById('conta').textContent=caixas.filter(c=>c.checked).length+' de '+caixas.length+' ok';}
+caixas.forEach(c=>{try{c.checked=localStorage.getItem('busca:'+c.dataset.k)==='1'}catch(_){}
+ c.onchange=()=>{try{localStorage.setItem('busca:'+c.dataset.k,c.checked?'1':'0')}catch(_){};conta();};});conta();
+</script></body></html>
