@@ -6,6 +6,7 @@ import html
 import json
 from collections import Counter
 from pathlib import Path
+from urllib.parse import quote
 
 AQUI = Path(__file__).parent
 ACERTO = {"1º lugar", "top 3", "certo"}
@@ -59,6 +60,15 @@ def lista(nomes, esperado):
     return f"<ol>{''.join(itens)}</ol>" if itens else '<span class="vazio">nada</span>'
 
 
+PESQUISA = {"antigo": "https://www.ms.gov.br/buscar/q={}", "novo": "https://portal.dev.pgd.ms.gov.br/servicos?q={}"}
+
+
+def pesquisar(termo, portal):
+    """Botão que abre a busca já feita no portal, para refazer com um clique."""
+    url = PESQUISA[portal].format(quote(termo, safe=""))
+    return f'<a class="pesquisar" href="{e(url)}" target="_blank" rel="noopener">pesquisar no {portal} ↗</a>'
+
+
 def video(lado):
     if not lado.get("video"):
         return ""
@@ -89,14 +99,15 @@ def gerar(dados):
     linhas = "".join(
         f"<tr><td><b>{e(c['termo'])}</b><br><small>{e(c['grupo'])} · {c['visitas']} visitas</small></td>"
         f"<td><small>{e(' ou '.join(c['esperado']) or 'nada')}</small></td>"
-        f"<td>{selo(c['antigo']['resultado'])}{lista(c['antigo']['nomes'], c['esperado'])}{video(c['antigo'])}</td>"
-        f"<td>{selo(c['novo']['resultado'])}<small> {c['novo']['total']} result.</small>{lista(c['novo']['nomes'], c['esperado'])}{video(c['novo'])}</td></tr>"
+        f"<td>{selo(c['antigo']['resultado'])} {pesquisar(c['termo'], 'antigo')}{lista(c['antigo']['nomes'], c['esperado'])}{video(c['antigo'])}</td>"
+        f"<td>{selo(c['novo']['resultado'])}<small> {c['novo']['total']} result.</small> {pesquisar(c['termo'], 'novo')}"
+        f"{lista(c['novo']['nomes'], c['esperado'])}{video(c['novo'])}</td></tr>"
         for c in casos)
 
     por_termo = {c["termo"]: c for c in casos}
     roteiro = "".join(
         f'<li><label><input type="checkbox" data-k="{e(t)}"> <b>{e(t)}</b> — deve aparecer: '
-        f'{e(" ou ".join(por_termo[t]["esperado"]) or "nenhum serviço")}</label></li>'
+        f'{e(" ou ".join(por_termo[t]["esperado"]) or "nenhum serviço")}</label> {pesquisar(t, "novo")}</li>'
         for t in ROTEIRO if t in por_termo)
 
     propostas = "".join(
@@ -137,6 +148,10 @@ article{{background:var(--card);border:1px solid var(--linha);border-radius:12px
 article h3{{margin:.2em 0;color:var(--azul);font-size:1.05em}}
 td video{{display:block;width:100%;max-width:420px;margin-top:8px;border:1px solid var(--linha);border-radius:var(--ds-radius-sm);background:var(--ds-color-neutral-100)}}
 a.abrir{{display:inline-block;margin-top:4px;font-size:.85em}}
+a.pesquisar{{display:inline-block;margin:2px 0;padding:2px 10px;border:1px solid var(--ds-color-border-accent);
+border-radius:var(--ds-radius-huge);background:var(--ds-color-primary-50);color:var(--azul);font-size:.8em;
+font-weight:600;text-decoration:none;white-space:nowrap}}
+a.pesquisar:hover,a.pesquisar:focus-visible{{background:var(--azul);color:var(--ds-color-neutral-0);outline:none}}
 #roteiro li{{margin:8px 0}}#roteiro input{{transform:scale(1.3);margin-right:6px}}
 </style></head><body><header class="faixa"></header><main>
 <h1>Buscador do portal: antigo × novo</h1>
