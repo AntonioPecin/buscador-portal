@@ -21,11 +21,11 @@ O resultado sai em **ordem alfabética do título** (`order_by('titulo')`), só 
 
 | Problema | Exemplo real (Matomo, jun a nov/2026) |
 |---|---|
-| Não tem ranking: o serviço mais procurado fica onde a letra manda | "ipva" (9.841 visitas) traz 20 serviços em ordem alfabética; a consulta de débito é o 6º |
+| Não tem ranking: o serviço mais procurado fica onde a letra manda | "ipva" (9.841 visitas) traz os serviços de IPVA em ordem alfabética; a consulta de débito é a 7ª (tela real, 30/11/2026) |
 | Não tolera erro de digitação | "indetidade", "bolitim de ocorrencia", "licenciamnto de veiculo" não trazem nada |
 | Procura a frase inteira como um bloco | "pagar licenciamento", "2 via do rg", "matrícula escolar" não trazem nada |
-| Sigla curta casa com qualquer palavra | "rg" casa com "outo**rg**a", "ene**rg**ia": 33 serviços, a carteira de identidade fica fora dos 10 primeiros |
-| Palavra comum devolve o catálogo inteiro | "de" traz 1.036 serviços |
+| Sigla curta casa com qualquer palavra | "rg" casa com "outo**rg**a", "ene**rg**ia", "a**rg**…": a carteira de identidade fica fora dos 10 primeiros |
+| Palavra comum devolve o catálogo inteiro | "de" traz serviço de todo tipo, em ordem alfabética |
 | O perfil "vence" a busca | quem busca "empresa" recebe todos os serviços para empresa, não o que tem "empresa" no nome |
 
 O teste lado a lado está em `buscar.py` e `gravar.mjs`; o placar e os vídeos ficam em `saida/<rodada>/`.
