@@ -4,6 +4,9 @@ Teste do buscador de serviços do portal: o **antigo** (EDS, www.ms.gov.br) cont
 buscas reais do cidadão. Atende o PBI [#1384469](https://tfs.sgi.ms.gov.br/tfs/Global/XVIA/_workitems/edit/1384469)
 (pedido da Duda no alinhamento de 30/11/2026).
 
+**Página publicada:** <https://fabioramos-02.github.io/buscador-portal/> (GitHub Pages do branch `master`; a raiz abre
+a rodada mais recente). Rodada nova: `node gravar.mjs`, `python buscar.py`, `python pagina.py`, commit e push.
+
 ## Como rodar
 
 ```powershell
