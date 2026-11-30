@@ -207,6 +207,12 @@ def main():
     destino = ultimo.with_name("buscador.html")
     tokens = (AQUI / "ds-tokens.css").read_text(encoding="utf-8")
     destino.write_text(gerar(dados).replace("/*__TOKENS__*/", tokens), encoding="utf-8")
+    # raiz do GitHub Pages abre a rodada mais recente
+    rel = destino.relative_to(AQUI).as_posix()
+    (AQUI / "index.html").write_text(
+        f'<!doctype html><meta charset="utf-8"><title>Buscador do portal</title>'
+        f'<meta http-equiv="refresh" content="0; url={rel}"><a href="{rel}">Abrir a rodada mais recente</a>\n',
+        encoding="utf-8")
     print("gravado:", destino)
 
 
